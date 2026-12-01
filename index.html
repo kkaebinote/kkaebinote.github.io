@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>깨비노트 플러스</title>
-<meta name="description" content="도깨비의세계 공지·쿠폰·이벤트 마감·점검 카운트다운·숙제·강화 재화 계산기">
+<meta name="description" content="도깨비의세계 공지·쿠폰·이벤트 마감·점검 카운트다운·문파 일정">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -82,10 +82,10 @@ td input{padding:6px 8px;text-align:right}
 /* home */
 .hero{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;background:linear-gradient(135deg,var(--jade-soft),var(--surface) 70%)}
 .clock{font-family:var(--f-display);font-size:40px;color:var(--jade);line-height:1.2;margin:4px 0}
-.hstats{display:grid;grid-template-columns:repeat(3,auto);gap:10px 24px}
+.hstats{display:grid;grid-template-columns:repeat(2,auto);gap:10px 24px}
 .hstats div{display:flex;flex-direction:column}
 .hstats b{font-family:var(--f-mono);font-size:20px}
-@media (max-width:560px){.hstats{grid-template-columns:repeat(3,1fr)}.clock{font-size:32px}}
+@media (max-width:560px){.hstats{grid-template-columns:repeat(2,1fr)}.clock{font-size:32px}}
 .dlist{list-style:none;margin:0;padding:0}
 .dlist li{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
 .dlist li:first-child{border-top:0}
@@ -427,10 +427,8 @@ el.querySelector('.enter').focus();})();
     <button data-tab="guild">문파</button>
     <button data-tab="patch">패치노트</button>
     <button data-tab="equip">내 장비</button>
-    <button data-tab="todo">숙제</button>
     <button data-tab="coupon">쿠폰<span class="nbadge hidden" id="nb-coupon"></span></button>
     <button data-tab="feed">공지·영상<span class="nbadge hidden" id="nb-feed"></span></button>
-    <button data-tab="growth">강화 재화</button>
     <details class="ext" id="ext">
       <summary>바로가기<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
       <div class="ext-menu">
@@ -463,7 +461,6 @@ el.querySelector('.enter').focus();})();
       <p class="muted" id="h-maint-at" style="margin:0"></p>
     </div>
     <div class="hstats">
-      <div><span class="muted">오늘 숙제</span><b id="h-todo">-</b></div>
       <div><span class="muted">미사용 쿠폰</span><b id="h-coupon">-</b></div>
       <div><span class="muted">일일 초기화까지</span><b id="h-reset">-</b></div>
     </div>
@@ -614,33 +611,6 @@ el.querySelector('.enter').focus();})();
   </div>
 </section>
 
-<!-- ============ 숙제 ============ -->
-<section id="tab-todo" class="hidden">
-  <div class="grid2">
-    <div class="card">
-      <div class="thead"><h3>일일 숙제</h3><span class="muted" id="t-dinfo"></span></div>
-      <div class="prog"><i id="t-dbar"></i></div>
-      <ul class="tlist" id="t-daily"></ul>
-      <div class="addrow"><input id="t-dnew" placeholder="숙제 추가 후 Enter"></div>
-    </div>
-    <div class="card">
-      <div class="thead"><h3>주간 숙제</h3><span class="muted" id="t-winfo"></span></div>
-      <div class="prog"><i id="t-wbar"></i></div>
-      <ul class="tlist" id="t-weekly"></ul>
-      <div class="addrow"><input id="t-wnew" placeholder="숙제 추가 후 Enter"></div>
-    </div>
-  </div>
-  <div class="card">
-    <h3>초기화 설정</h3>
-    <div class="grid2">
-      <div><label>일일 초기화 시각</label><select id="t-hour"></select></div>
-      <div><label>주간 초기화 요일</label><select id="t-wday"><option value="1">월요일</option><option value="3">수요일</option><option value="4">목요일</option><option value="0">일요일</option></select></div>
-      <div><label>정기 점검 시작 시각 (공지가 없을 때 사용)</label><select id="t-maint"></select></div>
-    </div>
-    <p class="muted" style="margin:10px 0 0">설정한 시각이 지나면 체크가 자동으로 풀립니다. 점검 시간은 공식 점검 공지가 올라오면 그 시간이 우선 적용됩니다.</p>
-  </div>
-</section>
-
 <!-- ============ 쿠폰 ============ -->
 <section id="tab-coupon" class="hidden">
   <div class="card">
@@ -698,39 +668,6 @@ el.querySelector('.enter').focus();})();
   </div>
 </section>
 
-<!-- ============ 강화 재화 계산기 ============ -->
-<section id="tab-growth" class="hidden">
-  <div class="card">
-    <p class="eyebrow">필요량 vs 보유량</p>
-    <h2>강화 재화 부족분 계산</h2>
-    <p class="muted" style="margin-top:-6px">목표 단계까지 필요한 재료는 <a href="https://kkaebigg.com/growth/equip/" target="_blank" rel="noopener">깨비지지 장비 강화 계산기</a>에서 확인해 입력하세요.</p>
-    <div style="overflow-x:auto">
-    <table id="gtable">
-      <thead><tr><th>재료</th><th>필요</th><th>보유</th><th>부족</th><th></th></tr></thead>
-      <tbody></tbody>
-    </table>
-    </div>
-    <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
-      <button class="chip" id="g-add">+ 재료 추가</button>
-      <button class="chip" id="g-reset">초기화</button>
-    </div>
-    <div class="res">
-      <div class="row"><span>부족한 엽전</span><b id="g-ylack">-</b></div>
-      <div class="row big"><span>엽전 부족분을 금전으로 환전하면</span><b id="g-gold">-</b></div>
-    </div>
-  </div>
-  <div class="card">
-    <h3>하루 파밍으로 며칠 걸릴까?</h3>
-    <div class="grid2">
-      <div><label>하루 평균 엽전 수급</label><div class="unit"><input id="d-yeop" type="number" min="0" value="300000"><span>엽전</span></div></div>
-      <div><label>하루 평균 금전 수급 (환전용)</label><div class="unit"><input id="d-gold" type="number" min="0" value="0"><span>금전</span></div></div>
-    </div>
-    <div class="res">
-      <div class="row big"><span>엽전 부족분 해소까지</span><b id="d-days">-</b></div>
-      <div class="muted">하루 엽전 + (하루 금전 × 300)으로 계산합니다.</div>
-    </div>
-  </div>
-</section>
 </main>
 <div class="toast" id="toast"></div>
 <footer>팬메이드 비공식 페이지입니다. 공지·쿠폰·이벤트·영상은 공식 커뮤니티와 YouTube에서 자동 수집되며, 원문이 우선합니다. 계산기 수치는 추정값입니다.</footer>
@@ -784,7 +721,7 @@ async function loadJSON(path){
  document.addEventListener('click',e=>{if(ext.open&&!ext.contains(e.target))ext.open=false;});
  document.addEventListener('keydown',e=>{if(e.key==='Escape')ext.open=false;});
  ext.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>ext.open=false));}
-const TABS=['home','guild','patch','equip','todo','coupon','feed','growth'];
+const TABS=['home','guild','patch','equip','coupon','feed'];
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x===b));
   TABS.forEach(t=>$('tab-'+t).classList.toggle('hidden',t!==b.dataset.tab));
@@ -794,11 +731,6 @@ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
 
 /* ================= 설정·시간 ================= */
 const cfg=Object.assign({hour:5,wday:3,maint:7},store.get('cfg',{}));
-for(let h=0;h<24;h++){$('t-hour').add(new Option(pad(h)+':00',h));$('t-maint').add(new Option(pad(h)+':00',h));}
-$('t-hour').value=cfg.hour;$('t-wday').value=cfg.wday;$('t-maint').value=cfg.maint;
-['t-hour','t-wday','t-maint'].forEach(id=>$(id).onchange=()=>{
-  cfg.hour=+$('t-hour').value;cfg.wday=+$('t-wday').value;cfg.maint=+$('t-maint').value;store.set('cfg',cfg);renderTodos();tick();
-});
 function lastDaily(now=new Date()){const d=new Date(now);d.setHours(cfg.hour,0,0,0);if(d>now)d.setDate(d.getDate()-1);return d;}
 function lastWeekly(now=new Date()){const d=new Date(now);d.setHours(cfg.hour,0,0,0);
   d.setDate(d.getDate()-(d.getDay()-cfg.wday+7)%7);if(d>now)d.setDate(d.getDate()-7);return d;}
@@ -879,38 +811,6 @@ const LINKS=[
   ['📒','원본 깨비노트','https://rok03.github.io/kkaebi-note/'],
 ];
 $('links').innerHTML=LINKS.map(([i,n,u])=>`<a href="${u}" target="_blank" rel="noopener"><i>${i}</i>${n}</a>`).join('');
-
-/* ================= 숙제 ================= */
-let todo=null;
-function initTodo(){
-  const def=MANUAL.todo_defaults||{daily:[],weekly:[]};
-  todo=store.get('todo',null)||{daily:def.daily.map(t=>({t,c:false})),weekly:def.weekly.map(t=>({t,c:false})),dKey:0,wKey:0};
-}
-function resetIfNeeded(){
-  const d=lastDaily().getTime(),w=lastWeekly().getTime();
-  if(todo.dKey!==d){todo.daily.forEach(x=>x.c=false);todo.dKey=d;}
-  if(todo.wKey!==w){todo.weekly.forEach(x=>x.c=false);todo.wKey=w;}
-}
-function renderTodos(){
-  if(!todo) return;
-  resetIfNeeded();
-  ['daily','weekly'].forEach(k=>{
-    const ul=$(k==='daily'?'t-daily':'t-weekly'),list=todo[k];
-    ul.innerHTML=list.map((x,i)=>`<li class="${x.c?'done':''}"><input type="checkbox" ${x.c?'checked':''} data-i="${i}"><span data-i="${i}">${esc(x.t)}</span><button class="x" data-del="${i}" title="삭제">×</button></li>`).join('')||'<li class="muted">항목을 추가하세요</li>';
-    ul.querySelectorAll('input').forEach(c=>c.onchange=()=>{list[+c.dataset.i].c=c.checked;saveTodo();});
-    ul.querySelectorAll('span[data-i]').forEach(s=>s.onclick=()=>{const x=list[+s.dataset.i];x.c=!x.c;saveTodo();});
-    ul.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{list.splice(+b.dataset.del,1);saveTodo();});
-    const done=list.filter(x=>x.c).length;
-    $(k==='daily'?'t-dbar':'t-wbar').style.width=(list.length?done/list.length*100:0)+'%';
-    const next=k==='daily'?new Date(lastDaily().getTime()+864e5):new Date(lastWeekly().getTime()+7*864e5);
-    $(k==='daily'?'t-dinfo':'t-winfo').textContent=`${done}/${list.length} · 초기화 ${fmtDate(next)}`;
-  });
-  $('h-todo').textContent=`${todo.daily.filter(x=>x.c).length}/${todo.daily.length}`;
-}
-function saveTodo(){store.set('todo',todo);renderTodos();}
-[['t-dnew','daily'],['t-wnew','weekly']].forEach(([id,k])=>$(id).onkeydown=e=>{
-  if(e.key==='Enter'&&e.target.value.trim()){todo[k].push({t:e.target.value.trim(),c:false});e.target.value='';saveTodo();}
-});
 
 /* ================= 쿠폰 ================= */
 let used=new Set(store.get('used',[])), hideUsed=store.get('hideUsed',false);
@@ -994,39 +894,6 @@ function renderVideos(){
 const setV=c=>{vChan=c;chips($('vchips'),['전체',...new Set((AUTO.videos||[]).map(v=>v.channel))],c,setV);renderVideos();};
 $('vsearch').oninput=renderVideos;
 
-/* ================= 공통 상수 ================= */
-const YEOP_PER_GOLD=300; // 금전 → 엽전 환전소 1:300
-
-/* ================= 강화 재화 계산기 ================= */
-const DEFAULT_MATS=[['엽전',0,0],['요혼석',0,0],['천요석',0,0],['장비 강화 비법서',0,0]];
-let mats=store.get('mats',DEFAULT_MATS.map(r=>r.slice()));
-function renderMats(){
-  $('gtable').querySelector('tbody').innerHTML=mats.map((r,i)=>
-    `<tr><td>${i<DEFAULT_MATS.length?esc(r[0]):`<input data-i="${i}" data-k="0" value="${esc(r[0])}" style="text-align:left">`}</td>
-     <td><input type="number" min="0" data-i="${i}" data-k="1" value="${r[1]}"></td>
-     <td><input type="number" min="0" data-i="${i}" data-k="2" value="${r[2]}"></td>
-     <td class="lackcell" data-i="${i}"></td>
-     <td>${i>=DEFAULT_MATS.length?`<button class="chip" data-del="${i}">×</button>`:''}</td></tr>`).join('');
-  $('gtable').querySelectorAll('input').forEach(el=>el.oninput=()=>{
-    const i=+el.dataset.i,k=+el.dataset.k;mats[i][k]=k===0?el.value:(parseFloat(el.value)||0);calcGrowth();});
-  $('gtable').querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{mats.splice(+b.dataset.del,1);renderMats();});
-  calcGrowth();
-}
-function calcGrowth(){
-  if(!$('gtable').querySelector('.lackcell'))return;
-  mats.forEach((r,i)=>{const lack=Math.max(0,r[1]-r[2]),c=$('gtable').querySelector(`.lackcell[data-i="${i}"]`);
-    c.innerHTML=r[1]===0?'<span class="muted">-</span>':lack>0?`<span class="lack">${fmt(lack)}</span>`:'<span class="ok">충분</span>';});
-  const y=Math.max(0,mats[0][1]-mats[0][2]),gold=Math.ceil(y/YEOP_PER_GOLD);
-  $('g-ylack').textContent=fmt(y)+' 엽전';$('g-gold').textContent=fmt(gold)+' 금전';
-  const perDay=num($('d-yeop'))+num($('d-gold'))*YEOP_PER_GOLD;
-  $('d-days').textContent=y===0?'부족 없음':perDay>0?Math.ceil(y/perDay).toLocaleString()+'일':'-';
-  store.set('mats',mats);store.set('daily',[$('d-yeop').value,$('d-gold').value]);
-}
-{const d=store.get('daily',null);if(d){$('d-yeop').value=d[0];$('d-gold').value=d[1];}}
-['d-yeop','d-gold'].forEach(id=>$(id).addEventListener('input',calcGrowth));
-$('g-add').onclick=()=>{mats.push(['기타 재료',0,0]);renderMats();};
-$('g-reset').onclick=()=>{mats=DEFAULT_MATS.map(r=>r.slice());renderMats();};
-
 /* ================= 1초 틱 ================= */
 let lastDKey=0;
 function tick(){
@@ -1048,7 +915,7 @@ function tick(){
   renderGS(now.getTime());tickGuild(now.getTime());
   document.querySelectorAll('.dleft[data-t]').forEach(el=>{const ms=+el.dataset.t-now;if(ms>0)el.textContent=el.dataset.p+left(ms);});
   const dk=lastDaily(now).getTime();
-  if(dk!==lastDKey){lastDKey=dk;renderTodos();renderEvents();renderCoupons();}
+  if(dk!==lastDKey){lastDKey=dk;renderEvents();renderCoupons();}
 }
 
 function setStatus(){
@@ -1385,8 +1252,7 @@ function initEquip(){
   if(m.status==='fulfilled') MANUAL=Object.assign(MANUAL,m.value);
   if(a.status==='rejected'&&location.protocol==='file:')
     toast('로컬 파일로 열면 데이터가 안 보여요. README의 로컬 실행 방법을 참고하세요.');
-  initTodo();setStatus();renderTips();setN('전체');setV('전체');setP('전체');renderBrief();renderGuild();initEquip();
-  renderMats();
+  setStatus();renderTips();setN('전체');setV('전체');setP('전체');renderBrief();renderGuild();initEquip();
   lastDKey=0;tick();setInterval(tick,1000);
   let t=store.get('tab','home');if(!TABS.includes(t))t='home';const b=document.querySelector(`nav button[data-tab="${t}"]`);if(b)b.click();
 })();

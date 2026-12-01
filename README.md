@@ -75,4 +75,4 @@ python -m http.server 8000            # http://localhost:8000 (file:// 로 열�
   Actions 실패 알림 메일이 오면 `tests/` 부터 돌려볼 것.
 - 요청은 2시간에 십여 건 수준으로 제한했다. 주기를 과하게 줄이지 말 것.
 - GitHub 는 60일간 저장소 활동이 없으면 스케줄 워크플로를 멈춘다. 멈추면 Actions 탭에서 다시 켜면 된다.
-- 체크 상태(숙제·쿠폰 사용 여부)는 각자 브라우저 localStorage 에만 저장된다.
+- 체크 상태(쿠폰 사용 여부 등)는 각자 브라우저 localStorage 에만 저장된다.

@@ -9,11 +9,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 
-:root{--bg:#f3f5f3;--surface:#fff;--sunk:#e8ece9;--line:#d5dcd8;--ink:#16201c;--ink2:#46534d;--ink3:#66736d;
+:root{--bg:#eaf0fa;--surface:#f6f9ff;--sunk:#e1e9f7;--line:#c9d6ec;--ink:#121a2b;--ink2:#41506b;--ink3:#61708c;
 --jade:#0f7a63;--jade-soft:#d9efe8;--vermil:#c4472b;--vermil-soft:#f8e1da;--gold:#9a6b12;--gold-soft:#f5ead2;
 --sky:#2c5f9e;--sky-soft:#e0eaf6;--purple:#7446c9;--purple-soft:#ece4fa;
 --f-display:"Black Han Sans","IBM Plex Sans KR",system-ui,sans-serif;--f-body:"IBM Plex Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;--r:10px}
-@media (prefers-color-scheme:dark){:root{--bg:#121816;--surface:#1a221f;--sunk:#222c28;--line:#33403b;--ink:#e6ece9;--ink2:#b5c2bc;--ink3:#8d9a94;
+@media (prefers-color-scheme:dark){:root{--bg:#0e1424;--surface:#151d31;--sunk:#1d2740;--line:#2d3a57;--ink:#e6ebf5;--ink2:#b3bfd6;--ink3:#8a97b2;
 --jade:#3fbf9c;--jade-soft:#173a31;--vermil:#ee7a5f;--vermil-soft:#40231c;--gold:#d9a843;--gold-soft:#3a2f17;--sky:#79a8e6;--sky-soft:#1c2c42;--purple:#b195ef;--purple-soft:#2c2342}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.55}
@@ -80,6 +80,12 @@ td input{padding:6px 8px;text-align:right}
 .note ul{margin:4px 0 0;padding-left:18px}
 .hidden{display:none}
 /* home */
+.mbar{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;padding:10px 16px;margin-bottom:16px;border-radius:var(--r);background:color-mix(in srgb,var(--surface) 88%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-left:4px solid var(--jade);box-shadow:var(--shadow)}
+.mbar b{font-size:14px}.mb-ico{font-size:16px}
+.mb-clock{font-family:var(--f-mono);font-size:18px;font-weight:700;color:var(--jade)}
+.mb-at{font-size:12.5px;color:var(--ink3);margin-left:auto}
+@media (max-width:560px){.mb-at{margin-left:0;width:100%}}
+.ghead{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap}
 .hero{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;background:linear-gradient(135deg,var(--jade-soft),var(--surface) 70%)}
 .clock{font-family:var(--f-display);font-size:40px;color:var(--jade);line-height:1.2;margin:4px 0}
 .hstats{display:grid;grid-template-columns:repeat(2,auto);gap:10px 24px}
@@ -96,7 +102,9 @@ td input{padding:6px 8px;text-align:right}
 .dlist li.past{opacity:.45}
 @media (max-width:560px){.dlist li{flex-wrap:wrap;gap:4px 12px}.dwhen{width:100%;text-align:left;padding-left:66px}}
 .tips{margin:0;padding-left:18px}.tips li{margin:6px 0}
-.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.links{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+@media (max-width:900px){.links{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:480px){.links{grid-template-columns:repeat(2,1fr)}}
 .links a{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:8px;padding:10px 12px;text-decoration:none;font-size:14px;background:var(--surface)}
 .links a:hover{border-color:var(--jade);color:var(--jade)}
 .links i{font-style:normal;font-size:18px}
@@ -312,6 +320,15 @@ details.pentry[open] .pcnt svg{transform:rotate(180deg)}
  .ext{display:none}
 }
 /* 이번 주 전투 일정 */
+.gsgrid{display:grid;grid-template-columns:1.35fr 1fr;gap:24px}
+.sclist-wrap{border-left:1px dashed var(--line);padding-left:22px}
+@media (max-width:760px){.gsgrid{grid-template-columns:1fr}.sclist-wrap{border-left:0;padding-left:0;border-top:1px dashed var(--line);padding-top:14px}}
+.sclist{list-style:none;margin:0;padding:0}
+.sclist li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);cursor:pointer}
+.sclist li:first-child{border-top:0}
+.sclist input{margin-top:3px;accent-color:var(--jade);width:16px;height:16px;flex:none}
+.sclist b{display:block;font-size:14px}.sclist small{color:var(--ink3);font-size:12px}
+.sclist li.done b{text-decoration:line-through;color:var(--ink3)}
 .gslist{list-style:none;margin:0;padding:0}
 .gslist li{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;padding:9px 0;border-top:1px solid var(--line)}
 .gslist li:first-child{border-top:0}
@@ -428,7 +445,7 @@ el.querySelector('.enter').focus();})();
     <button data-tab="patch">패치노트</button>
     <button data-tab="equip">내 장비</button>
     <button data-tab="coupon">쿠폰<span class="nbadge hidden" id="nb-coupon"></span></button>
-    <button data-tab="feed">공지·영상<span class="nbadge hidden" id="nb-feed"></span></button>
+    <button data-tab="feed">간편체크</button>
     <details class="ext" id="ext">
       <summary>바로가기<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
       <div class="ext-menu">
@@ -438,6 +455,7 @@ el.querySelector('.enter').focus();})();
         <a href="https://kkaebigg.com/deck/" target="_blank" rel="noopener"><i>🃏</i><span><b>도술 빌더</b><small>깨비지지</small></span><em>↗</em></a>
         <a href="https://kkaebigg.com/treasure/" target="_blank" rel="noopener"><i>🗺️</i><span><b>보물상자 지도</b><small>깨비지지</small></span><em>↗</em></a>
         <a href="https://rok03.github.io/kkaebi-note/" target="_blank" rel="noopener"><i>📒</i><span><b>원본 깨비노트</b><small>사냥 드랍률 · 주간 문파 기여도</small></span><em>↗</em></a>
+        <a href="https://coupon.kakaogames.com/dokkaebi/ko/" target="_blank" rel="noopener"><i>🎫</i><span><b>쿠폰 등록</b><small>공식 쿠폰 페이지</small></span><em>↗</em></a>
       </div>
     </details>
   </nav>
@@ -448,38 +466,42 @@ el.querySelector('.enter').focus();})();
   <a href="https://kkaebigg.com/deck/" target="_blank" rel="noopener"><i>🃏</i><b>도술 빌더</b><small>깨비지지</small></a>
   <a href="https://kkaebigg.com/treasure/" target="_blank" rel="noopener"><i>🗺️</i><b>보물상자 지도</b><small>깨비지지</small></a>
   <a href="https://rok03.github.io/kkaebi-note/" target="_blank" rel="noopener"><i>📒</i><b>원본 깨비노트</b><small>사냥 드랍률 · 주간 기여도</small></a>
+  <a href="https://coupon.kakaogames.com/dokkaebi/ko/" target="_blank" rel="noopener"><i>🎫</i><b>쿠폰 등록</b><small>공식 쿠폰 페이지</small></a>
 </aside>
 
 <main>
 <!-- ============ 홈 ============ -->
 <section id="tab-home">
-  <div class="hero card">
-    <div>
-      <p class="eyebrow" id="h-now"></p>
-      <h2 style="margin:0" id="h-maint-label">다음 정기 점검까지</h2>
-      <div class="clock" id="h-maint">-</div>
-      <p class="muted" id="h-maint-at" style="margin:0"></p>
-    </div>
-    <div class="hstats">
-      <div><span class="muted">미사용 쿠폰</span><b id="h-coupon">-</b></div>
-      <div><span class="muted">일일 초기화까지</span><b id="h-reset">-</b></div>
-    </div>
+  <div class="mbar" id="mbar">
+    <span class="mb-ico">🛠</span>
+    <b id="h-maint-label">다음 정기 점검까지</b>
+    <span class="mb-clock" id="h-maint">-</span>
+    <span class="mb-at" id="h-maint-at"></span>
   </div>
   <div class="card" id="tips-card">
     <p class="eyebrow">이번 주 꼭 볼 것</p>
     <h2 id="tips-title">할 일</h2>
     <div class="tcards" id="tips"></div>
   </div>
-  <div class="card hidden" id="gs-card">
-    <p class="eyebrow">매주 반복 · 한국 시간 · 가까운 순</p>
-    <h2>이번 주 전투 일정</h2>
-    <ul class="gslist" id="gslist"></ul>
-  </div>
   <div class="card">
     <div class="thead"><div><p class="eyebrow">이벤트 마감 · 쿠폰 만료 · 기한 있는 보상</p><h2 style="margin:0">놓치면 안 되는 일정</h2></div>
       <span class="upd" id="upd"><i></i><span>불러오는 중…</span></span></div>
     <ul class="dlist" id="dlist"></ul>
     <div class="chips" style="margin:10px 0 0"><button class="chip" id="d-more">전체 보기</button></div>
+  </div>
+  <div class="card hidden" id="gs-card">
+    <div class="gsgrid">
+      <div>
+        <p class="eyebrow">매주 반복 · 한국 시간 · 가까운 순</p>
+        <h2>이번 주 전투 일정</h2>
+        <ul class="gslist" id="gslist"></ul>
+      </div>
+      <div class="sclist-wrap">
+        <div class="thead"><div><p class="eyebrow" id="sc-eye">수 05:00 시즌 갱신 · 이 브라우저에만 저장</p><h2 style="margin:0">시즌 마무리 리스트</h2></div><button class="chip" id="sc-reset" type="button">초기화</button></div>
+        <p class="muted" id="sc-left" style="margin:0 0 6px;font-size:12.5px"></p>
+        <ul class="sclist" id="sclist"></ul>
+      </div>
+    </div>
   </div>
   <div class="card">
     <p class="eyebrow">바로가기</p>
@@ -493,8 +515,7 @@ el.querySelector('.enter').focus();})();
   <div class="hero card">
     <div>
       <p class="eyebrow" id="g-eyebrow">문파 공지</p>
-      <h2 style="margin:0">이번 주 기여도 마감까지</h2>
-      <div class="clock" id="g-dl">-</div>
+      <div class="ghead"><h2 style="margin:0">이번 시즌 마감까지</h2><div class="clock" id="g-dl">-</div></div>
       <p class="muted" style="margin:0" id="g-dlat"></p>
     </div>
     <div class="glinks" id="g-links"></div>
@@ -502,9 +523,8 @@ el.querySelector('.enter').focus();})();
   <div class="grid2">
     <div class="card">
       <p class="eyebrow">함께 오래 즐기기 위한 약속</p>
-      <h2>일정 · 운영 기준</h2>
+      <h2>운영 기준</h2>
       <div class="gsteps" id="g-join"></div>
-      <ul class="uplist" id="g-sched"></ul>
       <div class="tcards" id="g-rules" style="margin-top:12px"></div>
     </div>
     <div class="card">
@@ -538,47 +558,8 @@ el.querySelector('.enter').focus();})();
 
 <!-- ============ 패치노트 ============ -->
 <section id="tab-patch" class="hidden">
-  <div class="card hidden" id="pb-card">
-    <p class="eyebrow" id="pb-eyebrow">최신 정기 업데이트 · 공식 수치</p>
-    <h2 id="pb-title">한눈에 보기</h2>
-    <div class="pb-sec" id="pb-dmgsec">
-      <h3>도술 피해량 변화</h3>
-      <p class="muted" style="margin:-4px 0 10px;font-size:12.5px">≈ 는 공지에 '약'으로 표기된 값, PvE 는 PvP 피해량 그대로. 도술에 마우스를 올리면 추가 변경 사항이 보여요.</p>
-      <div class="dmg" id="pb-dmg"></div>
-      <ul class="pb-list" id="pb-other"></ul>
-    </div>
-    <div class="pb-sec" id="pb-zsec">
-      <h3 id="pb-ztitle"></h3>
-      <div class="zpow"><label for="pb-pow" style="margin:0">내 전투력</label><input id="pb-pow" type="number" min="0" step="1000" placeholder="예: 320000"><span class="muted" id="pb-zhint" style="font-size:12.5px"></span></div>
-      <div style="overflow-x:auto"><table class="zt" id="pb-zones"></table></div>
-      <p class="muted" id="pb-znote" style="margin:8px 0 0;font-size:12.5px"></p>
-    </div>
-    <div class="pb-sec" id="pb-tsec">
-      <h3 id="pb-ttitle"></h3>
-      <div class="tl" id="pb-tl"></div>
-      <div class="tlx" id="pb-tlx"></div>
-      <p class="muted" id="pb-tnote" style="margin:8px 0 0;font-size:12.5px"></p>
-    </div>
-    <div class="pb-sec hidden" id="pb-bsec">
-      <h3 id="pb-btitle"></h3>
-      <div style="overflow-x:auto"><table class="zt" id="pb-bt"></table></div>
-      <p class="muted" id="pb-bnote" style="margin:8px 0 0;font-size:12.5px"></p>
-    </div>
-    <div class="pb-sec hidden" id="pb-msec">
-      <h3 id="pb-mtitle"></h3>
-      <div style="overflow-x:auto"><table class="zt" id="pb-mt"></table></div>
-      <p class="muted" id="pb-mnote" style="margin:8px 0 0;font-size:12.5px"></p>
-    </div>
-    <div class="pb-sec hidden" id="pb-dsec">
-      <h3 id="pb-dtitle"></h3>
-      <div class="chips" id="pb-dtabs" style="margin:0 0 10px"></div>
-      <p class="muted" id="pb-dunit" style="margin:0 0 6px;font-size:12.5px"></p>
-      <div class="drank" id="pb-drank"></div>
-      <div class="dcards" id="pb-dcards"></div>
-      <ul class="pb-list" id="pb-dnotes"></ul>
-      <p class="muted" id="pb-dcredit" style="margin:8px 0 0;font-size:12.5px"></p>
-    </div>
-    <div class="pb-sec hidden" id="pb-usec">
+  <div class="card hidden" id="pb-card2">
+    <div class="hidden" id="pb-usec">
       <h3 id="pb-utitle"></h3>
       <ul class="uplist" id="pb-up"></ul>
       <p class="muted" id="pb-unote" style="margin:8px 0 0;font-size:12.5px"></p>
@@ -587,7 +568,7 @@ el.querySelector('.enter').focus();})();
   </div>
   <div class="card">
     <p class="eyebrow">타임라인 · 최신 순 · 공식 공지 요약</p>
-    <h2>정식 오픈 이후 변경 사항</h2>
+    <h2>공식 업데이트 및 패치 사항</h2>
     <input class="search" id="p-search" placeholder="검색 (예: 엽전, 강화, 추가 효과)">
     <div class="chips" id="p-chips"></div>
     <div class="ptools"><span class="muted" id="p-count"></span><button class="chip" id="p-toggle" type="button">모두 펼치기</button></div>
@@ -646,20 +627,48 @@ el.querySelector('.enter').focus();})();
   </div>
 </section>
 
-<!-- ============ 공지·영상 ============ -->
+<!-- ============ 간편체크 ============ -->
 <section id="tab-feed" class="hidden">
-  <div class="fseg" role="tablist">
-    <button type="button" data-f="notice" class="on">📢 공식 공지 <b id="f-ncount"></b></button>
-    <button type="button" data-f="video">▶️ 공략 영상 <b id="f-vcount"></b></button>
+  <div class="card hidden" id="pb-card">
+    <p class="eyebrow" id="pb-eyebrow">최신 정기 업데이트 · 공식 수치</p>
+    <h2 id="pb-title">한눈에 보기</h2>
+    <div class="pb-sec" id="pb-dmgsec">
+      <h3>도술 피해량 변화</h3>
+      <p class="muted" style="margin:-4px 0 10px;font-size:12.5px">≈ 는 공지에 '약'으로 표기된 값, PvE 는 PvP 피해량 그대로. 도술에 마우스를 올리면 추가 변경 사항이 보여요.</p>
+      <div class="dmg" id="pb-dmg"></div>
+      <ul class="pb-list" id="pb-other"></ul>
+    </div>
+    <div class="pb-sec" id="pb-zsec">
+      <h3 id="pb-ztitle"></h3>
+      <div class="zpow"><label for="pb-pow" style="margin:0">내 전투력</label><input id="pb-pow" type="number" min="0" step="1000" placeholder="예: 320000"><span class="muted" id="pb-zhint" style="font-size:12.5px"></span></div>
+      <div style="overflow-x:auto"><table class="zt" id="pb-zones"></table></div>
+      <p class="muted" id="pb-znote" style="margin:8px 0 0;font-size:12.5px"></p>
+    </div>
+    <div class="pb-sec" id="pb-tsec">
+      <h3 id="pb-ttitle"></h3>
+      <div class="tl" id="pb-tl"></div>
+      <div class="tlx" id="pb-tlx"></div>
+      <p class="muted" id="pb-tnote" style="margin:8px 0 0;font-size:12.5px"></p>
+    </div>
+    <div class="pb-sec hidden" id="pb-bsec">
+      <h3 id="pb-btitle"></h3>
+      <div style="overflow-x:auto"><table class="zt" id="pb-bt"></table></div>
+      <p class="muted" id="pb-bnote" style="margin:8px 0 0;font-size:12.5px"></p>
+    </div>
+    <div class="pb-sec hidden" id="pb-msec">
+      <h3 id="pb-mtitle"></h3>
+      <div style="overflow-x:auto"><table class="zt" id="pb-mt"></table></div>
+      <p class="muted" id="pb-mnote" style="margin:8px 0 0;font-size:12.5px"></p>
+    </div>
+    <div class="pb-sec hidden" id="pb-dsec">
+      <h3 id="pb-dtitle"></h3>
+      <div class="chips" id="pb-dtabs" style="margin:0 0 10px"></div>
+      <div class="dcards" id="pb-dcards"></div>
+      <ul class="pb-list" id="pb-dnotes"></ul>
+      <p class="muted" id="pb-dcredit" style="margin:8px 0 0;font-size:12.5px"></p>
+    </div>
   </div>
-  <div class="card" id="f-notice">
-    <p class="eyebrow">공식 커뮤니티 · 자동 수집</p>
-    <h2>공식 공지 모아보기</h2>
-    <div class="chips" id="nchips"></div>
-    <ul class="nlist" id="nlist"></ul>
-    <button class="more" id="n-more" type="button"></button>
-  </div>
-  <div class="card hidden" id="f-video">
+  <div class="card" id="f-video">
     <p class="eyebrow">YouTube · 최근 2주</p>
     <h2>최근 공략 영상</h2>
     <input class="search" id="vsearch" placeholder="제목·채널 검색 (예: 황무지, 기동, 무과금)">
@@ -726,7 +735,6 @@ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x===b));
   TABS.forEach(t=>$('tab-'+t).classList.toggle('hidden',t!==b.dataset.tab));
   store.set('tab',b.dataset.tab);
-  if(b.dataset.tab==='feed') markFeedSeen();
 });
 
 /* ================= 설정·시간 ================= */
@@ -781,7 +789,7 @@ function renderEvents(){
     const name=e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.name)}</a>`:esc(e.name);
     const sub=e.items?`<br><span class="muted" style="font-size:12px">${e.items.map(i=>i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.name)}</a>`:esc(i.name)).join(' · ')}</span>`:'';
     return `<li class="${e.past?'past':''}"><span class="dd ${cls}">${badge}</span>
-      <span class="dname">${name}<span class="src">${e.src}</span>${sub}<br><span class="dleft" data-t="${target.getTime()}" data-p="${e.before?'시작까지 ':'남은 시간 '}">${e.past?'':(e.before?'시작까지 ':'남은 시간 ')+left(ms)}</span></span>
+      <span class="dname">${name}<span class="src">${e.src}</span>${sub}</span>
       <span class="dwhen">${when}</span></li>`;}).join(''):'<li class="empty">30일 안에 예정된 일정이 없습니다.</li>';
 }
 $('d-more').onclick=()=>{showPast=!showPast;renderEvents();};
@@ -797,18 +805,12 @@ function renderTips(){
 
 /* ================= 링크 ================= */
 const LINKS=[
-  ['🎫','쿠폰 등록','https://coupon.kakaogames.com/dokkaebi/ko/'],
   ['📢','공식 커뮤니티','https://forum.kakaogames.com/dokkaebi'],
   ['🎲','확률 정보','https://forum.kakaogames.com/dokkaebi/postList/?code=prob'],
-  ['🛟','고객센터','https://kakaogames.oqupie.com/portal/3248'],
   ['▶️','공식 YouTube','https://www.youtube.com/@dokkaebi.saegye'],
   ['💬','카카오 채널','https://pf.kakao.com/_DxkxbbX'],
-  ['⬇️','게임 다운로드','https://dokkaebi.kakaogames.com/download'],
   ['📜','운영 정책','https://web-data-cdn.kakaogames.com/real/www/html/terms/index.html'],
   ['🧮','깨비지지','https://kkaebigg.com/'],
-  ['🃏','도술 빌더 (깨비지지)','https://kkaebigg.com/deck/'],
-  ['🗺️','보물상자 지도 (깨비지지)','https://kkaebigg.com/treasure/'],
-  ['📒','원본 깨비노트','https://rok03.github.io/kkaebi-note/'],
 ];
 $('links').innerHTML=LINKS.map(([i,n,u])=>`<a href="${u}" target="_blank" rel="noopener"><i>${i}</i>${n}</a>`).join('');
 
@@ -828,7 +830,6 @@ function renderCoupons(){
   $('clist').querySelectorAll('[data-c]').forEach(c=>c.onchange=()=>{c.checked?used.add(c.dataset.c):used.delete(c.dataset.c);store.set('used',[...used]);renderCoupons();});
   $('c-hide').textContent=hideUsed?'사용한 쿠폰 보이기':'사용한 쿠폰 숨기기';
   const unused=list.filter(c=>!used.has(c.code)).length;
-  $('h-coupon').textContent=unused+'개';
   // 처음 보는 쿠폰이 생기면 탭에 배지
   const seen=new Set(store.get('seenCoupons',[]));
   const fresh=list.filter(c=>!seen.has(c.code)).length;
@@ -851,38 +852,10 @@ $('c-next').onclick=()=>{
 $('c-copyall').onclick=()=>{const l=liveCoupons().filter(c=>!used.has(c.code)).map(c=>c.code);l.length?copy(l.join('\n')):toast('미사용 쿠폰이 없어요');};
 $('c-hide').onclick=()=>{hideUsed=!hideUsed;store.set('hideUsed',hideUsed);renderCoupons();};
 
-/* ================= 공지 ================= */
-let nFilter='전체',nShowAll=false;const N_LIMIT=10;
-const lastSeen=store.get('lastSeenNotice',null);   // 마지막 방문 때 본 최신 공지 시각
-function isNew(n){return lastSeen&&n.date>lastSeen;}
-function renderNotices(){
-  const all=(AUTO.notices||[]).filter(n=>nFilter==='전체'||n.tag===nFilter);
-  const list=nShowAll?all:all.slice(0,N_LIMIT);
-  $('n-more').textContent=all.length>N_LIMIT?(nShowAll?'접기 ▲':`이전 공지 ${all.length-N_LIMIT}개 더 보기 ▼`):'';
-  $('f-ncount').textContent=(AUTO.notices||[]).length||'';
-  $('nlist').innerHTML=list.map(n=>`<li><span class="date">${fmtDay(new Date(n.date))}</span><span class="tag t-${esc(n.tag)}">${esc(n.tag)}</span>
-     <span class="ntitle"><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>${isNew(n)?'<span class="new">N</span>':''}</span></li>`).join('')
-    ||'<li class="empty">공지가 없습니다.</li>';
-  const fresh=(AUTO.notices||[]).filter(isNew).length;
-  $('nb-feed').textContent=fresh;$('nb-feed').classList.toggle('hidden',!fresh);
-}
-function markFeedSeen(){
-  const top=(AUTO.notices||[])[0];
-  if(top) store.set('lastSeenNotice',top.date);
-  $('nb-feed').classList.add('hidden');
-}
-$('n-more').onclick=()=>{nShowAll=!nShowAll;renderNotices();if(!nShowAll)$('f-notice').scrollIntoView({block:'start',behavior:'smooth'});};
-const setFeed=f=>{document.querySelectorAll('.fseg button').forEach(b=>b.classList.toggle('on',b.dataset.f===f));
-  $('f-notice').classList.toggle('hidden',f!=='notice');$('f-video').classList.toggle('hidden',f!=='video');store.set('feedView',f);};
-document.querySelectorAll('.fseg button').forEach(b=>b.onclick=()=>setFeed(b.dataset.f));
-setFeed(store.get('feedView','notice')==='video'?'video':'notice');
-const setN=t=>{nFilter=t;nShowAll=false;const tags=['전체',...new Set((AUTO.notices||[]).map(n=>n.tag))];chips($('nchips'),tags,t,setN);renderNotices();};
-
 /* ================= 영상 ================= */
 let vChan='전체';
 function renderVideos(){
   const q=$('vsearch').value.trim().toLowerCase();
-  $('f-vcount').textContent=(AUTO.videos||[]).length||'';
   const list=(AUTO.videos||[]).filter(v=>(vChan==='전체'||v.channel===vChan)&&(!q||(v.title+v.channel).toLowerCase().includes(q)));
   $('vgrid').innerHTML=list.length?list.map(v=>
     `<a class="vcard" href="https://youtu.be/${esc(v.id)}" target="_blank" rel="noopener">
@@ -898,7 +871,6 @@ $('vsearch').oninput=renderVideos;
 let lastDKey=0;
 function tick(){
   const now=new Date();
-  $('h-now').textContent='지금 '+fmtDate(now);
   const m=maintInfo(now);
   if(m.official&&now>=m.start){
     $('h-maint-label').textContent=`${m.kind} 점검 진행 중 · 종료까지`;
@@ -911,8 +883,7 @@ function tick(){
       ?`${fmtDate(m.start)} ~ ${fmtDate(m.end)} · <a href="${esc(m.url)}" target="_blank" rel="noopener">공식 공지 확인됨</a>`
       :`${fmtDate(m.start)} 예상 (매주 수요일, 공지 전 추정치)`;
   }
-  $('h-reset').textContent=left(lastDaily(now).getTime()+864e5-now).replace(/^0일 /,'');
-  renderGS(now.getTime());tickGuild(now.getTime());
+  renderGS(now.getTime());tickGuild(now.getTime());tickSC(now.getTime());
   document.querySelectorAll('.dleft[data-t]').forEach(el=>{const ms=+el.dataset.t-now;if(ms>0)el.textContent=el.dataset.p+left(ms);});
   const dk=lastDaily(now).getTime();
   if(dk!==lastDKey){lastDKey=dk;renderEvents();renderCoupons();}
@@ -950,6 +921,29 @@ function renderGS(now=Date.now()){
       <span class="gsleft">${live?'진행 중':left(ms)}</span></li>`;}).join('');
 }
 
+/* ================= 시즌 마무리 리스트 (guild.json season_checklist) ================= */
+// 시즌 = 수 05:00 ~ 다음 수 05:00. 체크 상태는 시즌이 바뀌면 자동 초기화
+let sc={};
+const scEnd=(now=Date.now())=>gsNext({wday:3,time:'05:00'},now).st;
+function scLoad(){const k=scEnd().getTime(),v=store.get('season-check',{});sc=v.k===k?v:{k};}
+function renderSC(){
+  const L=GUILD?.season_checklist||[];
+  const wrap=document.querySelector('.sclist-wrap');if(!wrap)return;
+  wrap.classList.toggle('hidden',!L.length);if(!L.length)return;
+  scLoad();
+  $('sclist').innerHTML=L.map(([t,sub],i)=>`<li class="${sc[i]?'done':''}" data-i="${i}"><input type="checkbox" ${sc[i]?'checked':''} tabindex="-1"><span><b>${esc(t)}</b>${sub?`<small>${esc(sub)}</small>`:''}</span></li>`).join('');
+  $('sclist').querySelectorAll('li').forEach(li=>li.onclick=()=>{const i=li.dataset.i;sc[i]=!sc[i];store.set('season-check',sc);renderSC();});
+  $('sc-reset').onclick=()=>{sc={k:sc.k};store.set('season-check',sc);renderSC();};
+  tickSC();
+}
+function tickSC(now=Date.now()){
+  if(!GUILD?.season_checklist?.length)return;
+  const e=scEnd(now);
+  if(sc.k&&sc.k!==e.getTime()){renderSC();return;}
+  const L=GUILD.season_checklist,done=L.filter((_,i)=>sc[i]).length;
+  $('sc-left').textContent=`${done}/${L.length} 완료 · 시즌 마감 ${fmtDate(e)}까지 ${left(e-now)}`;
+}
+
 /* ================= 문파 (guild.json) ================= */
 let GUILD=null, gc={};
 function gDeadline(now=Date.now()){const d=GUILD?.contribution?.deadline;if(!d)return null;return gsNext({wday:d.wday,time:d.time},now).st;}
@@ -975,8 +969,6 @@ function renderGuild(){
   $('g-links').innerHTML=L.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join('');
   $('g-join').innerHTML=(G.join||[]).map((j,i)=>`<div><i>${esc(j.icon)}</i><b>${esc(j.title)}</b><small>STEP ${i+1} · ${esc(j.sub||'')}</small>${j.link!=null&&L[j.link]?`<a href="${esc(L[j.link].url)}" target="_blank" rel="noopener">입장 ↗</a>`:''}</div>`).join('');
   $('g-join').classList.toggle('hidden',!(G.join||[]).length);
-  $('g-sched').innerHTML=(G.schedule||[]).map(([d,t])=>`<li><b>${esc(d)}</b><span>${esc(t)}</span></li>`).join('');
-  $('g-sched').classList.toggle('hidden',!(G.schedule||[]).length);
   const ICON={info:'ⓘ',warn:'⚠',ok:'✓'};
   $('g-rules').innerHTML=(G.rules||[]).map(([tone,b,t])=>`<div class="tcard tc-${esc(tone)}"><h4><span>${ICON[tone]||'ⓘ'}</span>${esc(b)}</h4><p>${esc(t)}</p></div>`).join('');
   // 기여도 계산기
@@ -1024,7 +1016,7 @@ function tickGuild(now=Date.now()){
 function renderBrief(){
   const P=PATCH;
   if(!P||!Array.isArray(P.damage)) return;
-  $('pb-card').classList.remove('hidden');
+  $('pb-card').classList.remove('hidden');$('pb-card2').classList.remove('hidden');
   const d=P.date?new Date(P.date+'T00:00:00+09:00'):null;
   $('pb-eyebrow').textContent=`최신 정기 업데이트 · ${d?`${d.getMonth()+1}/${d.getDate()}(${WD[d.getDay()]})`:''} · 공식 수치`;
   $('pb-title').textContent=(P.title||'')+' 한눈에';
@@ -1070,10 +1062,9 @@ function renderBrief(){
   $('pb-bsec').classList.toggle('hidden',!B?.stages?.length);
   if(B?.stages?.length){
     $('pb-btitle').textContent=B.title||'돌파 천장';
-    // 천장 N: 실패 N번 뒤 다음 시도는 확정 → 최대 N+1회, 기대 시도 = Σ_{k≤N} k·p·q^(k-1) + (N+1)·q^N
-    const exp=(p,N)=>{const q=1-p;let e=0;for(let k=1;k<=N;k++)e+=k*p*q**(k-1);return e+(N+1)*q**N;};
-    $('pb-bt').innerHTML='<tr><th>단계</th><th style="text-align:right">성공 확률</th><th style="text-align:right">천장</th><th style="text-align:right">최대 시도</th><th style="text-align:right">평균 시도</th><th style="text-align:right">천장 없을 때</th></tr>'+
-      B.stages.map(x=>{const p=x.p/100,N=x.ceil;return `<tr class="${x.p<=10?'hard':''}"><td>${esc(x.step)}</td><td class="n">${x.p}%</td><td class="n">${N!=null?'실패 '+N+'회':'-'}</td><td class="n">${N!=null?(N+1)+'회':'-'}</td><td class="n">${N!=null?exp(p,N).toFixed(1)+'회':'-'}</td><td class="n">${(1/p).toFixed(1)}회</td></tr>`;}).join('');
+    // 천장 N: 실패 N번 뒤 다음 시도는 확정 → 최대 N+1회
+    $('pb-bt').innerHTML='<tr><th>단계</th><th style="text-align:right">성공 확률</th><th style="text-align:right">천장</th><th style="text-align:right">최대 시도</th></tr>'+
+      B.stages.map(x=>{const N=x.ceil;return `<tr class="${x.p<=10?'hard':''}"><td>${esc(x.step)}</td><td class="n">${x.p}%</td><td class="n">${N!=null?'실패 '+N+'회':'-'}</td><td class="n">${N!=null?(N+1)+'회':'-'}</td></tr>`;}).join('');
     $('pb-bnote').innerHTML=esc(B.note||'')+(B.prob_source?` · 확률 원문: <a href="${esc(B.prob_source[1])}" target="_blank" rel="noopener">${esc(B.prob_source[0])}</a>`:'');
   }
   // 요령서 구매
@@ -1093,9 +1084,7 @@ function renderBrief(){
   if(modes.length){
     $('pb-dtitle').textContent=D.title||'추천 덱';
     $('pb-dcredit').innerHTML=esc(D.credit||'')+(D.links?.length?' · '+D.links.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join(' · '):'');
-    const show=k=>{const X=D[k],mx=Math.max(...X.rank.map(r=>r[1]));
-      $('pb-dunit').textContent=X.unit||'';
-      $('pb-drank').innerHTML=X.rank.map(([n,v],i)=>`<span class="${i<(X.top?.length||0)?'top':''}">${esc(n)}</span><span class="t ${i<(X.top?.length||0)?'top':''}"><i style="width:${v/mx*100}%"></i></span><span class="v">${fmt(v)}${esc(X.fmt||'')}</span>`).join('');
+    const show=k=>{const X=D[k];
       $('pb-dcards').innerHTML=(X.top||[]).map(t=>`<div class="dcard"><h4><span>${esc(t.style)} · ${esc(t.ult)}</span><b>${fmt(t.val)}${esc(X.fmt||'')}</b></h4>
         ${t.detail?`<div class="dd2">${esc(t.detail)}</div>`:''}<div class="dseq">${t.order.map((o,i)=>`<span class="${o===t.ult?'u':''}">${i+1}. ${o===t.ult?'★ ':''}${esc(o)}</span>`).join('')}</div></div>`).join('');
       $('pb-dnotes').innerHTML=(X.notes||[]).map(n=>`<li>${esc(n)}</li>`).join('');
@@ -1252,7 +1241,7 @@ function initEquip(){
   if(m.status==='fulfilled') MANUAL=Object.assign(MANUAL,m.value);
   if(a.status==='rejected'&&location.protocol==='file:')
     toast('로컬 파일로 열면 데이터가 안 보여요. README의 로컬 실행 방법을 참고하세요.');
-  setStatus();renderTips();setN('전체');setV('전체');setP('전체');renderBrief();renderGuild();initEquip();
+  setStatus();renderTips();setV('전체');setP('전체');renderBrief();renderGuild();renderSC();initEquip();
   lastDKey=0;tick();setInterval(tick,1000);
   let t=store.get('tab','home');if(!TABS.includes(t))t='home';const b=document.querySelector(`nav button[data-tab="${t}"]`);if(b)b.click();
 })();

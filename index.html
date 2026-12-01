@@ -128,9 +128,8 @@ td input{padding:6px 8px;text-align:right}
 footer{max-width:1040px;margin:0 auto;padding:0 16px 40px;color:var(--ink3);font-size:12px}
 
 .t-이벤트{background:var(--purple-soft);color:var(--purple)}.t-확률{background:var(--gold-soft);color:var(--gold)}
-body{background:#f4e8dc}
-body::before{content:"";position:fixed;inset:-12px;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(255,247,238,.30),rgba(250,236,224,.55)),var(--world) center 35%/cover no-repeat;filter:blur(2px)}
-@media (prefers-color-scheme:dark){body{background:#2a2226}body::before{background:linear-gradient(180deg,rgba(38,28,32,.62),rgba(30,22,26,.78)),var(--world) center 35%/cover no-repeat}}
+body{background:#0d1530}
+body::before{content:"";position:fixed;inset:-12px;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(10,18,46,.45),rgba(10,16,40,.68)),var(--world) center 40%/cover no-repeat;filter:blur(3px)}
 :root{--world:url('assets/world.jpg')}
 .intro{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px;cursor:pointer;background:#0d1530;transition:opacity .45s ease}
 .intro::before{content:"";position:absolute;inset:-30px;background:var(--world) center/cover no-repeat;filter:blur(18px) brightness(.6)}
@@ -139,7 +138,7 @@ body::before{content:"";position:fixed;inset:-12px;z-index:-1;pointer-events:non
 .intro.out{opacity:0;pointer-events:none}
 @keyframes introPulse{50%{box-shadow:0 0 0 8px rgba(160,190,255,.16)}}
 @media (prefers-reduced-motion:reduce){.intro{transition:none}.intro .enter{animation:none}}
-footer{color:var(--ink2)}footer a{color:var(--ink)}
+footer{color:#d6def2}footer a{color:#f3ead6}
 .card{background:color-mix(in srgb,var(--surface) 80%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .card .tcard,.card .note,.card .escore{background:color-mix(in srgb,var(--sunk) 75%,transparent)}
 header{background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(6px)}
@@ -290,8 +289,8 @@ details.pentry[open] .pcnt svg{transform:rotate(180deg)}
 .sidelinks{display:none}
 @media (min-width:1400px){
  .sidelinks{display:flex;flex-direction:column;gap:10px;position:fixed;top:96px;width:184px;left:max(16px,calc((100vw - 1040px)/2 - 208px));z-index:4}
- .sl-head{margin:0 4px 2px;font-family:var(--f-display);font-size:18px;color:var(--ink2);text-shadow:0 1px 6px rgba(255,248,240,.8);display:flex;flex-direction:column;line-height:1.2}
- .sidelinks .sl-head small{font-family:var(--f-body);font-size:11.5px;color:var(--ink3);opacity:.9;margin-top:3px}
+ .sl-head{margin:0 4px 2px;font-family:var(--f-display);font-size:18px;color:#f3ead6;text-shadow:0 2px 8px rgba(0,0,0,.5);display:flex;flex-direction:column;line-height:1.2}
+ .sidelinks .sl-head small{font-family:var(--f-body);font-size:11.5px;color:#f3ead6;opacity:.9;margin-top:3px}
  .sidelinks a{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--ink);background:color-mix(in srgb,var(--surface) 85%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid color-mix(in srgb,var(--line) 70%,transparent);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s,border-color .15s;position:relative}
  .sidelinks a::after{content:"↗";position:absolute;right:14px;top:12px;color:var(--ink3);font-size:13px}
  .sidelinks a:hover{transform:translateX(3px);border-color:var(--gold);box-shadow:var(--shadow-lg)}
@@ -303,7 +302,7 @@ details.pentry[open] .pcnt svg{transform:rotate(180deg)}
 /* 중간 폭(사이드 패널 열린 브라우저 등): 좁은 세로 레일 */
 @media (min-width:1240px) and (max-width:1399px){
  .sidelinks{display:flex;flex-direction:column;gap:8px;position:fixed;top:92px;width:88px;left:max(8px,calc((100vw - 1040px)/2 - 96px));z-index:4}
- .sl-head{margin:0;font-family:var(--f-display);font-size:14px;color:var(--ink2);text-shadow:0 1px 6px rgba(255,248,240,.8);text-align:center}
+ .sl-head{margin:0;font-family:var(--f-display);font-size:14px;color:#f3ead6;text-shadow:0 2px 8px rgba(0,0,0,.5);text-align:center}
  .sl-head small{display:none}
  .sidelinks a{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;text-decoration:none;color:var(--ink);background:color-mix(in srgb,var(--surface) 88%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid color-mix(in srgb,var(--line) 70%,transparent);border-radius:12px;padding:10px 6px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
  .sidelinks a:hover{transform:translateX(2px);border-color:var(--gold)}

@@ -419,6 +419,7 @@ details.pentry[open] .pcnt svg{transform:rotate(180deg)}
 .uplist li:first-child{border-top:0}
 .uplist b{color:var(--gold);font-size:12.5px}
 @media (max-width:640px){.gsteps{grid-template-columns:1fr}.uplist li{grid-template-columns:1fr;gap:2px}}
+.vsum{margin:0 0 14px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}.vsum h4{margin:0 0 2px;font-size:14px}.vsum .vsn{font-size:11px;color:var(--ink3);margin-bottom:8px}.vsum .vsi{padding:10px 0;border-top:1px dashed var(--line)}.vsum .vsi a{color:var(--ink);font-weight:600;font-size:13px;text-decoration:none}.vsum .vsm{font-size:11px;color:var(--ink3);margin:2px 0 4px}.vsum ul{margin:0;padding-left:18px;font-size:12px;line-height:1.55;color:var(--ink2)}.vsum li{margin:2px 0}
 </style>
 </head>
 <body>
@@ -673,7 +674,8 @@ el.querySelector('.enter').focus();})();
     <h2>최근 공략 영상</h2>
     <input class="search" id="vsearch" placeholder="제목·채널 검색 (예: 황무지, 기동, 무과금)">
     <div class="chips" id="vchips"></div>
-    <div class="vgrid" id="vgrid"></div>
+    <div class="vsum hidden" id="vsum"></div>
+<div class="vgrid" id="vgrid"></div>
   </div>
 </section>
 
@@ -853,6 +855,10 @@ $('c-copyall').onclick=()=>{const l=liveCoupons().filter(c=>!used.has(c.code)).m
 $('c-hide').onclick=()=>{hideUsed=!hideUsed;store.set('hideUsed',hideUsed);renderCoupons();};
 
 /* ================= 영상 ================= */
+/* 조회수 상위 영상 요약 (data/video_notes.json) */
+function renderVSum(V){const el=$('vsum');if(!el)return;const it=(V&&V.items)||[];el.classList.toggle('hidden',!it.length);if(!it.length)return;
+  el.innerHTML=`<h4>${esc(V.title||'조회수 상위 영상 요약')}</h4><div class="vsn">${esc(V.note||'')}${V.updated_at?' · '+esc(V.updated_at.slice(5).replace('-','/'))+' 정리':''}</div>`+it.map(x=>`<div class="vsi"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(x.id)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a><div class="vsm">${esc(x.channel)}${x.views?` · 조회 ${fmt(x.views)}`:''}</div><ul>${(x.points||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('');}
+fetch('data/video_notes.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(V=>{try{renderVSum(V)}catch(e){}}).catch(()=>{});
 let vChan='전체';
 function renderVideos(){
   const q=$('vsearch').value.trim().toLowerCase();

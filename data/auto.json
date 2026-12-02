@@ -1,9 +1,17 @@
 {
  "notices": [
   {
+   "id": 1229430,
+   "board": "notice",
+   "title": "12월 2일(수) 정기 점검 완료 및 보상 지급 안내",
+   "date": "2026-12-02T10:02+09:00",
+   "tag": "보상",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1229430"
+  },
+  {
    "id": 1229415,
    "board": "update",
-   "title": "12월 2일(수) 업데이트 안내",
+   "title": "[내용추가] 12월 2일(수) 업데이트 안내",
    "date": "2026-12-02T09:48+09:00",
    "tag": "업데이트",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=update&id=1229415"
@@ -75,7 +83,7 @@
   {
    "id": 1229212,
    "board": "notice",
-   "title": "12월 2일(수) 정기 점검 안내",
+   "title": "[완료][내용추가] 12월 2일(수) 정기 점검 안내",
    "date": "2026-12-01T23:00+09:00",
    "tag": "점검",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1229212"
@@ -311,21 +319,21 @@
    "date": "2026-11-25T09:35+09:00",
    "tag": "업데이트",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=update&id=1224599"
-  },
-  {
-   "id": 1224594,
-   "board": "notice",
-   "title": "11월 25일(수) 점검 후 변경되는 확률 정보 안내",
-   "date": "2026-11-25T09:34+09:00",
-   "tag": "확률",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1224594"
   }
  ],
  "pinned": [
   {
+   "id": 1229430,
+   "board": "notice",
+   "title": "12월 2일(수) 정기 점검 완료 및 보상 지급 안내",
+   "date": "2026-12-02T10:02+09:00",
+   "tag": "보상",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1229430"
+  },
+  {
    "id": 1229212,
    "board": "notice",
-   "title": "12월 2일(수) 정기 점검 안내",
+   "title": "[완료][내용추가] 12월 2일(수) 정기 점검 안내",
    "date": "2026-12-01T23:00+09:00",
    "tag": "점검",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1229212"
@@ -357,7 +365,7 @@
   {
    "id": 10859,
    "board": "notice",
-   "title": "오류 및 개선사항 제보 통합 안내 [26/11/26 10:00 최신화]",
+   "title": "오류 및 개선사항 제보 통합 안내 [26/12/02 10:08 최신화]",
    "date": "2026-11-18T03:00+09:00",
    "tag": "안내",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=10859"
@@ -388,11 +396,11 @@
   }
  ],
  "maintenance": {
-  "title": "12월 2일(수) 정기 점검 안내",
-  "kind": "정기",
-  "start": "2026-12-02T07:00+09:00",
-  "end": "2026-12-02T10:00+09:00",
-  "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1229212"
+  "title": "11월 26일(목) 임시 점검 안내",
+  "kind": "임시",
+  "start": "2026-11-26T07:00+09:00",
+  "end": "2026-11-26T10:00+09:00",
+  "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1225158"
  },
  "coupons": [
   {
@@ -450,11 +458,27 @@
  ],
  "videos": [
   {
+   "id": "CySDd5uHleg",
+   "title": "도깨비 무과금 업뎃 후 꼭 해야하는 12가지 정리 - 온천 + 전래동화 + 승천의 탑 + 천요석 구입 + 단각 상품 등등",
+   "channel": "도모",
+   "date": "2026-12-02T10:51+09:00",
+   "views": 598,
+   "official": false
+  },
+  {
+   "id": "YEQ1QzMg2XA",
+   "title": "[도깨비의세계] 업데이트 리뷰 / 신규컨텐츠들 알아봅시다 [무소과금 꿀팁가이드]",
+   "channel": "투즈TV",
+   "date": "2026-12-02T09:55+09:00",
+   "views": 2243,
+   "official": false
+  },
+  {
    "id": "jh2-8HLgyDE",
    "title": "[도깨비의세계] 12.2 업데이트 리뷰 - 중요 변경사항 체크 / 쵸피 무이1",
    "channel": "쵸튜브[쵸피]",
    "date": "2026-12-02T09:50+09:00",
-   "views": 0,
+   "views": 2436,
    "official": false
   },
   {
@@ -462,7 +486,7 @@
    "title": "[도깨비의 세계] 12월 역대급 성장 개편! 12.02 업데이트 미리보기 [공식방송 총정리]",
    "channel": "투즈TV",
    "date": "2026-12-01T22:30+09:00",
-   "views": 29246,
+   "views": 34143,
    "official": false
   },
   {
@@ -470,7 +494,7 @@
    "title": "[도깨비의세계] 7:30 공식 라방 - 큰거 오나요? / 쵸피 무이1",
    "channel": "쵸튜브[쵸피]",
    "date": "2026-12-01T22:20+09:00",
-   "views": 30477,
+   "views": 30566,
    "official": false
   },
   {
@@ -478,7 +502,7 @@
    "title": "[도깨비의세계] 7시반 공식방송 대기방 큰거오나요~ [무소과금 꿀팁가이드]",
    "channel": "투즈TV",
    "date": "2026-12-01T22:13+09:00",
-   "views": 41937,
+   "views": 42001,
    "official": false
   },
   {
@@ -486,7 +510,7 @@
    "title": "[도깨비의세계] 🔥기동 코인 떡상중 - 대규모 업데이트 예고 / 산군 장비 교체, 천요석 수급, 도술 개편, 사냥터등",
    "channel": "쵸튜브[쵸피]",
    "date": "2026-12-01T21:40+09:00",
-   "views": 23498,
+   "views": 25607,
    "official": false
   },
   {
@@ -494,7 +518,7 @@
    "title": "도깨비 무과금 생방송 정리 - 전래동화 비경 개편 + 천요석 + 타바로 + 승천의 탑 등등",
    "channel": "도모",
    "date": "2026-12-01T21:04+09:00",
-   "views": 27107,
+   "views": 29550,
    "official": false
   },
   {
@@ -502,7 +526,7 @@
    "title": "[도깨비의 세계]7시30분 공식라방 꿰뚫는저격6돌 완료 ㅋ_ㅋ 5.0공  62만투력6돌파 7개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
    "channel": "깨비야",
    "date": "2026-12-01T20:54+09:00",
-   "views": 26692,
+   "views": 26799,
    "official": false
   },
   {
@@ -510,7 +534,7 @@
    "title": "도깨비의세계 LIVE 👾 [26.12.01]",
    "channel": "도깨비의세계 공식",
    "date": "2026-12-01T20:45+09:00",
-   "views": 68292,
+   "views": 68640,
    "official": true
   },
   {
@@ -542,7 +566,7 @@
    "title": "[도깨비의 세계] 전설장비 추가옵션 효율&추천🔥공격력3배 효율",
    "channel": "투즈TV",
    "date": "2026-11-30T18:53+09:00",
-   "views": 44250,
+   "views": 44435,
    "official": false
   },
   {
@@ -550,7 +574,7 @@
    "title": "[도깨비의세계] 논란의 무과금 전투력 62만 7천 / 과연 주작일까?",
    "channel": "쵸튜브[쵸피]",
    "date": "2026-11-30T18:51+09:00",
-   "views": 22840,
+   "views": 22935,
    "official": false
   },
   {
@@ -558,7 +582,7 @@
    "title": "도깨비 무과금 공략과 정보 10가지 - 대좌의 장, 천요석 이벤트, 전설 장비 현황",
    "channel": "도모",
    "date": "2026-11-30T16:50+09:00",
-   "views": 33584,
+   "views": 33760,
    "official": false
   },
   {
@@ -574,7 +598,7 @@
    "title": "[도깨비의세계] 차원점령전 보상 \"척살 도술\" 선택 가이드 / 단일 DPS 최강",
    "channel": "쵸튜브[쵸피]",
    "date": "2026-11-30T09:07+09:00",
-   "views": 36002,
+   "views": 36175,
    "official": false
   },
   {
@@ -590,7 +614,7 @@
    "title": "[도깨비의 세계]약속은 지켰다..조화단 3개째!ㅋ_ㅋ 4.8공  57만투력6돌파 4개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
    "channel": "깨비야",
    "date": "2026-11-29T05:58+09:00",
-   "views": 51398,
+   "views": 51403,
    "official": false
   },
   {
@@ -598,7 +622,7 @@
    "title": "[도깨비의 세계]터져서 리방 ㅈㅅ 내가 야근을 할줄이야..만귀령패 구매완료ㅋ_ㅋ 4.9공  58만투력6돌파 5개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
    "channel": "깨비야",
    "date": "2026-11-29T05:00+09:00",
-   "views": 8280,
+   "views": 8290,
    "official": false
   },
   {
@@ -614,7 +638,7 @@
    "title": "도깨비 무과금 천요석 이벤트 공략 7가지 - 정기단 300 + 요혼석 10 - 깨비지지 계산기 활용",
    "channel": "도모",
    "date": "2026-11-28T14:31+09:00",
-   "views": 42205,
+   "views": 42388,
    "official": false
   },
   {
@@ -622,25 +646,9 @@
    "title": "[도깨비의세계] 정기단으로 천요석 제작 이벤트 추가 / 패치전까지 필수시청",
    "channel": "쵸튜브[쵸피]",
    "date": "2026-11-28T12:53+09:00",
-   "views": 46821,
-   "official": false
-  },
-  {
-   "id": "ToTS9oumjY8",
-   "title": "[도깨비의 세계]리방 도전자의 전설 장신구 비싸졌네ㅋ_ㅋ 4.8공  57만투력6돌파 4개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
-   "channel": "깨비야",
-   "date": "2026-11-28T03:58+09:00",
-   "views": 26876,
-   "official": false
-  },
-  {
-   "id": "Pp9A63uwq8I",
-   "title": "도깨비 무과금 성준PD님의 선물 - 천요석 30개?! / 재조율권 20개?!",
-   "channel": "도모",
-   "date": "2026-11-27T19:25+09:00",
-   "views": 12484,
+   "views": 46850,
    "official": false
   }
  ],
- "updated_at": "2026-12-02T09:55+09:00"
+ "updated_at": "2026-12-02T11:18+09:00"
 }

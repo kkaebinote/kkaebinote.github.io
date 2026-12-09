@@ -384,7 +384,35 @@ details.pentry[open] .pcnt svg{transform:rotate(180deg)}
 .dseq{display:flex;flex-wrap:wrap;gap:4px;font-size:12px}
 .dseq span{background:var(--sunk);border-radius:6px;padding:2px 6px}
 .dseq span.u{background:var(--gold-soft);color:var(--gold);font-weight:700}
+.dseq span sup{font-size:10px;color:var(--jade);font-weight:700;margin-left:2px;vertical-align:baseline}
+.dcard h4 span{min-width:0;overflow-wrap:anywhere}
+.dcard h4 b{white-space:nowrap;color:var(--vermil)}
+.dempty{font-size:13px;color:var(--ink3);padding:10px 0}
 .zt tr.hard td:first-child{color:var(--vermil);font-weight:700}
+/* 돌파 천장: 접힘 + 내 돌파 계산기 */
+.bdet>summary{list-style:none;display:flex;align-items:center;gap:8px;cursor:pointer;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.bdet>summary::-webkit-details-marker{display:none}
+.bdet>summary h3{margin:0;font-size:inherit}
+.bdet>summary .bsum{flex:1;min-width:0;font-size:12.5px;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bdet>summary svg{width:12px;height:12px;flex:0 0 auto;transition:transform .2s;color:var(--ink3)}
+.bdet[open]>summary svg{transform:rotate(180deg)}
+.bdet[open]>summary{border-bottom-left-radius:0;border-bottom-right-radius:0}
+.bdet .bbody{border:1px solid var(--line);border-top:0;border-radius:0 0 var(--r) var(--r);padding:12px}
+.bnew{font-size:11px;font-weight:700;color:#fff;background:var(--vermil);border-radius:999px;padding:1px 7px}
+.bcalc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.bcalc label{font-size:12.5px;color:var(--ink2);display:flex;flex-direction:column;gap:4px;margin:0}
+.bout{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:6px}
+.bout div{border:1px solid var(--line);border-radius:var(--r);padding:8px 10px;background:var(--sunk)}
+.bout small{display:block;font-size:11.5px;color:var(--ink3)}
+.bout b{font-family:var(--f-mono);font-size:17px}
+.bout div.sure{background:var(--jade-soft)}.bout div.sure b{color:var(--jade)}
+.bbar{height:8px;background:var(--sunk);border-radius:4px;overflow:hidden;margin:2px 0 4px}
+.bbar i{display:block;height:100%;background:var(--gold);border-radius:4px}
+.bhint{font-size:12px;color:var(--ink3);margin:0 0 12px}
+.zt tr.cur td{background:var(--gold-soft)}
+#pb-bt th,#pb-bt td{white-space:nowrap}
+.bdet .bbody{background:var(--surface)}
+@media (max-width:520px){.bout{grid-template-columns:1fr 1fr}.bout div:last-child{grid-column:1/-1}#pb-bt{font-size:12.5px}#pb-bt th,#pb-bt td{padding:6px 5px}}
 .glinks{display:flex;flex-direction:column;gap:8px;justify-content:center}
 .glinks a{display:block;text-align:center;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:var(--r);background:var(--jade);color:#fff}
 .glinks a+a{background:var(--sky)}
@@ -652,9 +680,24 @@ el.querySelector('.enter').focus();})();
       <p class="muted" id="pb-tnote" style="margin:8px 0 0;font-size:12.5px"></p>
     </div>
     <div class="pb-sec hidden" id="pb-bsec">
-      <h3 id="pb-btitle"></h3>
-      <div style="overflow-x:auto"><table class="zt" id="pb-bt"></table></div>
-      <p class="muted" id="pb-bnote" style="margin:8px 0 0;font-size:12.5px"></p>
+      <details class="bdet" id="pb-bdet">
+        <summary><h3 id="pb-btitle"></h3><span class="bnew hidden" id="pb-bnew">NEW</span><span class="bsum" id="pb-bsum"></span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+        <div class="bbody">
+          <div class="bcalc">
+            <label>돌파 단계<select id="pb-bstep"></select></label>
+            <label>지금까지 실패한 횟수<input id="pb-bfail" type="number" min="0" step="1" value="0" inputmode="numeric"></label>
+          </div>
+          <div class="bout">
+            <div id="pb-bo1"><small>다음 시도 성공 확률</small><b id="pb-bp">-</b></div>
+            <div><small>천장까지 남은 최대 시도</small><b id="pb-bmax">-</b></div>
+            <div><small>평균적으로 더 필요한 시도</small><b id="pb-bavg">-</b></div>
+          </div>
+          <div class="bbar"><i id="pb-bbar" style="width:0"></i></div>
+          <p class="bhint" id="pb-bhint"></p>
+          <div style="overflow-x:auto"><table class="zt" id="pb-bt"></table></div>
+          <p class="muted" id="pb-bnote" style="margin:8px 0 0;font-size:12.5px"></p>
+        </div>
+      </details>
     </div>
     <div class="pb-sec hidden" id="pb-msec">
       <h3 id="pb-mtitle"></h3>
@@ -663,7 +706,9 @@ el.querySelector('.enter').focus();})();
     </div>
     <div class="pb-sec hidden" id="pb-dsec">
       <h3 id="pb-dtitle"></h3>
+      <div class="chips" id="pb-dsort" style="margin:0 0 6px"></div>
       <div class="chips" id="pb-dtabs" style="margin:0 0 10px"></div>
+      <p class="muted" id="pb-dhint" style="margin:0 0 8px;font-size:12.5px"></p>
       <div class="dcards" id="pb-dcards"></div>
       <ul class="pb-list" id="pb-dnotes"></ul>
       <p class="muted" id="pb-dcredit" style="margin:8px 0 0;font-size:12.5px"></p>
@@ -858,6 +903,44 @@ $('c-hide').onclick=()=>{hideUsed=!hideUsed;store.set('hideUsed',hideUsed);rende
 /* 조회수 상위 영상 요약 (data/video_notes.json) */
 function renderVSum(V){const el=$('vsum');if(!el)return;const it=(V&&V.items)||[];el.classList.toggle('hidden',!it.length);if(!it.length)return;
   el.innerHTML=`<h4>${esc(V.title||'조회수 상위 영상 요약')}</h4><div class="vsn">${esc(V.note||'')}${V.updated_at?' · '+esc(V.updated_at.slice(5).replace('-','/'))+' 정리':''}</div>`+it.map(x=>`<div class="vsi"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(x.id)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a><div class="vsm">${esc(x.channel)}${x.views?` · 조회 ${fmt(x.views)}`:''}</div><ul>${(x.points||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('');}
+/* 추천 덱: 깨비지지 '유저 추천' 인기 덱 (data/decks.json, Actions 'decks'가 3시간마다 갱신) */
+function renderDecks(DK){
+  const sec=$('pb-dsec');
+  if(!DK?.popular){sec.classList.add('hidden');return;}
+  sec.classList.remove('hidden');
+  $('pb-dtitle').textContent='추천 덱 · 유저 추천 인기';
+  const TY=[['single','단일'],['aoe','광역'],['pvp','PvP']], SO=[['today','오늘 인기'],['popular','전체 인기']];
+  const cnt=X=>X?Object.values(X.items||{}).reduce((n,r)=>n+r.length,0):0;
+  const md=d=>{const x=new Date(d+'T00:00:00+09:00');return `${x.getMonth()+1}/${x.getDate()}`;};
+  const at=s=>s?s.slice(5,10).replace('-','/')+' '+s.slice(11,16):'';
+  // 오늘 인기는 하루 동안 쌓임 → 오늘 덱이 3개 미만이면 어제 결과를 보여 줌
+  const pickSort=so=>{
+    if(so!=='today') return {X:DK.popular,hint:`전체 기간 추천 수 순위 · ${at(DK.popular.at)} 기준`};
+    if(cnt(DK.today)>=3||!cnt(DK.yesterday)) return {X:DK.today,hint:`오늘(${md(DK.today.date)}) 받은 추천 수 순위 · ${at(DK.today.at)} 기준`};
+    return {X:DK.yesterday,hint:`오늘은 아직 추천이 적어서 어제(${md(DK.yesterday.date)}) 순위를 보여 줘요 · ${at(DK.yesterday.at)} 기준`};
+  };
+  const card=(d,so)=>{
+    const seq=(d.order||[]).map((o,n)=>`<span>${n+1}. ${esc(o)}${d.brk?.[o]?`<sup>${d.brk[o]}돌</sup>`:''}</span>`).join('')+(d.ult?`<span class="u">R ${esc(d.ult)}</span>`:'');
+    const meta=[d.author,(d.tags||[]).join('·')].filter(Boolean).map(esc).join(' · ');
+    const score=so==='today'&&d.today!=null?`오늘 ♡${fmt(d.today)}`:`♡${fmt(d.likes)}`;
+    return `<div class="dcard"><h4><span>${esc(d.name)}</span><b>${score}</b></h4><div class="dd2">${meta}</div><div class="dseq">${seq}</div></div>`;
+  };
+  let so=store.get('dsort','today'), ty=store.get('dtype','aoe');
+  if(!SO.some(x=>x[0]===so))so='today'; if(!TY.some(x=>x[0]===ty))ty='aoe';
+  const draw=()=>{
+    store.set('dsort',so);store.set('dtype',ty);
+    chips($('pb-dsort'),SO.map(x=>x[1]),SO.find(x=>x[0]===so)[1],l=>{so=SO.find(x=>x[1]===l)[0];draw();});
+    chips($('pb-dtabs'),TY.map(x=>x[1]),TY.find(x=>x[0]===ty)[1],l=>{ty=TY.find(x=>x[1]===l)[0];draw();});
+    const {X,hint}=pickSort(so), rows=X?.items?.[ty]||[];
+    $('pb-dhint').textContent=hint;
+    $('pb-dcards').innerHTML=rows.length?rows.map(d=>card(d,so)).join(''):'<div class="dempty">이 분류엔 아직 추천된 덱이 없어요.</div>';
+  };
+  draw();
+  $('pb-dnotes').innerHTML='<li>숫자는 그 도술의 돌파 단계, R은 궁극기예요. 내 강화·돌파 상태에 따라 맞는 덱은 달라요.</li>';
+  const src=DK.source||['깨비지지 도술 빌더 · 유저 추천','https://kkaebigg.com/deck/'];
+  $('pb-dcredit').innerHTML=`출처: <a href="${esc(src[1])}" target="_blank" rel="noopener">${esc(src[0])} ↗</a> · 덱 이름과 구성은 각 작성자의 것이에요. 빌드 설명은 원문에서 보세요.`;
+}
+fetch('data/decks.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(D=>{try{renderDecks(D)}catch(e){}}).catch(()=>{});
 fetch('data/video_notes.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(V=>{try{renderVSum(V)}catch(e){}}).catch(()=>{});
 let vChan='전체';
 function renderVideos(){
@@ -1063,14 +1146,37 @@ function renderBrief(){
     const marks=[...new Set([T[0].start,...T.filter(b=>b.kind!=='gap').map(b=>b.start),T[T.length-1].end])];
     $('pb-tlx').innerHTML=marks.map(t=>`<span style="left:${(mins(t)-s0)/span*100}%">${esc(t)}</span>`).join('');
   }
-  // 돌파 천장
+  // 돌파 천장 (기본 접힘 + 내 돌파 계산기)
   const B=P.breakthrough;
   $('pb-bsec').classList.toggle('hidden',!B?.stages?.length);
   if(B?.stages?.length){
     $('pb-btitle').textContent=B.title||'돌파 천장';
-    // 천장 N: 실패 N번 뒤 다음 시도는 확정 → 최대 N+1회
-    $('pb-bt').innerHTML='<tr><th>단계</th><th style="text-align:right">성공 확률</th><th style="text-align:right">천장</th><th style="text-align:right">최대 시도</th></tr>'+
-      B.stages.map(x=>{const N=x.ceil;return `<tr class="${x.p<=10?'hard':''}"><td>${esc(x.step)}</td><td class="n">${x.p}%</td><td class="n">${N!=null?'실패 '+N+'회':'-'}</td><td class="n">${N!=null?(N+1)+'회':'-'}</td></tr>`;}).join('');
+    // 천장 N: 실패 N번 뒤 다음 시도는 확정 → 최대 N+1회. 평균 시도 = (1-(1-p)^(N+1))/p
+    const avg=(p,n)=>n==null?1/p:(1-Math.pow(1-p,n+1))/p;
+    const f1=x=>x.toFixed(1).replace(/\.0$/,'');
+    // 확률·천장이 바뀐 지 14일 안이면 펼치고 NEW 표시 (breakthrough.updated: YYYY-MM-DD)
+    const fresh=B.updated&&(Date.now()-new Date(B.updated+'T00:00:00+09:00'))<14*864e5;
+    $('pb-bnew').classList.toggle('hidden',!fresh);
+    if(fresh)$('pb-bdet').open=true;
+    const st=B.stages;
+    $('pb-bstep').innerHTML=st.map((x,i)=>`<option value="${i}">${esc(x.step)} · ${x.p}%</option>`).join('');
+    const sv=store.get('bt',{}); if(st[sv.i])$('pb-bstep').value=sv.i; if(sv.f)$('pb-bfail').value=sv.f;
+    const draw=()=>{
+      const i=+$('pb-bstep').value||0, x=st[i], N=x.ceil, p=x.p/100;
+      let f=Math.floor(num($('pb-bfail'))); if(N!=null&&f>N){f=N;$('pb-bfail').value=f;}
+      store.set('bt',{i,f});
+      const sure=N!=null&&f>=N;
+      $('pb-bp').textContent=sure?'100% (확정)':x.p+'%';
+      $('pb-bo1').classList.toggle('sure',sure);
+      $('pb-bmax').textContent=N!=null?(N-f+1)+'회':'-';
+      $('pb-bavg').textContent=sure?'1회':f1(avg(p,N==null?null:N-f))+'회';
+      $('pb-bbar').style.width=N?Math.min(100,f/N*100)+'%':'0';
+      $('pb-bhint').textContent=N==null?'이 단계는 천장 정보가 없어요.':sure?'다음 시도는 천장으로 성공이 확정돼요.':`천장까지 실패 ${N-f}회 남았어요 (천장 ${N}회 중 ${f}회 실패).`;
+      $('pb-bsum').textContent=`내 ${x.step}: `+(N==null?x.p+'%':sure?'다음 시도 확정':`최대 ${N-f+1}회 · 평균 ${f1(avg(p,N-f))}회`);
+      $('pb-bt').innerHTML='<tr><th>단계</th><th style="text-align:right">성공 확률</th><th style="text-align:right">천장</th><th style="text-align:right">최대 시도</th><th style="text-align:right">평균 시도</th></tr>'+
+        st.map((y,k)=>{const M=y.ceil;return `<tr class="${[y.p<=10?'hard':'',k===i?'cur':''].join(' ').trim()}"><td>${esc(y.step)}</td><td class="n">${y.p}%</td><td class="n">${M!=null?'실패 '+M+'회':'-'}</td><td class="n">${M!=null?(M+1)+'회':'-'}</td><td class="n">${f1(avg(y.p/100,M))}회</td></tr>`;}).join('');
+    };
+    $('pb-bstep').onchange=draw; $('pb-bfail').oninput=draw; draw();
     $('pb-bnote').innerHTML=esc(B.note||'')+(B.prob_source?` · 확률 원문: <a href="${esc(B.prob_source[1])}" target="_blank" rel="noopener">${esc(B.prob_source[0])}</a>`:'');
   }
   // 요령서 구매
@@ -1083,20 +1189,6 @@ function renderBrief(){
       M.rows.map(r=>`<tr><td>${esc(r.shop)}</td><td class="n">${esc(r.per)} ${fmt(r.n)}회</td><td class="n">${fmt(wk(r))}회</td></tr>`).join('')+
       `<tr class="ok"><td><b>합계</b></td><td></td><td class="n"><b>${fmt(tot)}회</b></td></tr>`;
     $('pb-mnote').textContent=M.note||'';
-  }
-  // 추천 덱 스냅샷
-  const D=P.decks,modes=D?['boss','hunt'].filter(k=>D[k]?.rank?.length):[];
-  $('pb-dsec').classList.toggle('hidden',!modes.length);
-  if(modes.length){
-    $('pb-dtitle').textContent=D.title||'추천 덱';
-    $('pb-dcredit').innerHTML=esc(D.credit||'')+(D.links?.length?' · '+D.links.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join(' · '):'');
-    const show=k=>{const X=D[k];
-      $('pb-dcards').innerHTML=(X.top||[]).map(t=>`<div class="dcard"><h4><span>${esc(t.style)} · ${esc(t.ult)}</span><b>${fmt(t.val)}${esc(X.fmt||'')}</b></h4>
-        ${t.detail?`<div class="dd2">${esc(t.detail)}</div>`:''}<div class="dseq">${t.order.map((o,i)=>`<span class="${o===t.ult?'u':''}">${i+1}. ${o===t.ult?'★ ':''}${esc(o)}</span>`).join('')}</div></div>`).join('');
-      $('pb-dnotes').innerHTML=(X.notes||[]).map(n=>`<li>${esc(n)}</li>`).join('');
-      store.set('dmode',k);
-      chips($('pb-dtabs'),modes.map(m=>D[m].label||m),D[k].label||k,lbl=>show(modes.find(m=>(D[m].label||m)===lbl)));};
-    const saved=store.get('dmode','boss');show(modes.includes(saved)?saved:modes[0]);
   }
   const U=P.upcoming;
   $('pb-usec').classList.toggle('hidden',!U?.items?.length);

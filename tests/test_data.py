@@ -106,5 +106,25 @@ class Guild(unittest.TestCase):
             self.assertIn(g["server"], sg["servers"])
 
 
+class Decks(unittest.TestCase):
+    """data/decks.json (scripts/decks.py 가 만듦) 형식"""
+    def test_decks(self):
+        f = DATA / "decks.json"
+        if not f.exists():
+            return
+        d = json.loads(f.read_text(encoding="utf-8"))
+        self.assertTrue(d["source"][1].startswith("https://"))
+        for k in ("popular", "today", "yesterday"):
+            sec = d.get(k)
+            if not sec:
+                continue
+            for t, rows in sec["items"].items():
+                self.assertIn(t, ("single", "aoe", "pvp"))
+                self.assertLessEqual(len(rows), 3)
+                for r in rows:
+                    self.assertTrue(r["name"] and r["order"], "덱 이름·도술 순서 필수")
+                    self.assertNotIn("body", r, "빌드 설명 본문은 저장하지 않음")
+
+
 if __name__ == "__main__":
     unittest.main()

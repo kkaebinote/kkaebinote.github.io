@@ -1,9 +1,33 @@
 {
  "notices": [
   {
+   "id": 1232058,
+   "board": "notice",
+   "title": "12월 9일(수) 정기 점검 안내",
+   "date": "2026-12-08T22:18+09:00",
+   "tag": "점검",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1232058"
+  },
+  {
+   "id": 1230770,
+   "board": "event",
+   "title": "도깨비의세계 도사님들과 함께하는 크리스마스 특별한 기부 (~12/16 정기 점검 전)",
+   "date": "2026-12-08T21:15+09:00",
+   "tag": "점검",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1230770"
+  },
+  {
+   "id": 1232028,
+   "board": "notice",
+   "title": "전투 및 성장 멤버십 10, 20일권 판매 종료 사전 안내",
+   "date": "2026-12-08T20:53+09:00",
+   "tag": "안내",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1232028"
+  },
+  {
    "id": 1231810,
    "board": "notice",
-   "title": "12월 8일(화) 19:30 정기 라이브 방송 안내",
+   "title": "[링크추가] 12월 8일(화) 19:30 정기 라이브 방송 안내",
    "date": "2026-12-08T12:00+09:00",
    "tag": "방송",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1231810"
@@ -281,22 +305,6 @@
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1227178"
   },
   {
-   "id": 1227131,
-   "board": "notice",
-   "title": "<45차> 비정상적인 게임 진행 관련 계정 제재 및 보호 조치 안내",
-   "date": "2026-11-27T18:09+09:00",
-   "tag": "제재",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1227131"
-  },
-  {
-   "id": 1227067,
-   "board": "notice",
-   "title": "도깨비의세계 X 커피베이 제휴 프로모션 안내",
-   "date": "2026-11-27T17:00+09:00",
-   "tag": "안내",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1227067"
-  },
-  {
    "id": 1226474,
    "board": "event",
    "title": "반란의 영웅, 박지훈 배우님 수상 기념 CM해월의 특별 선물 도착!",
@@ -311,24 +319,24 @@
    "date": "2026-11-25T15:45+09:00",
    "tag": "이벤트",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1224937"
-  },
-  {
-   "id": 1224662,
-   "board": "event",
-   "title": "친선전을 즐기고 선물 당첨의 기회도 잡아보세요! (~12/8 23:59)",
-   "date": "2026-11-25T10:00+09:00",
-   "tag": "이벤트",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1224662"
   }
  ],
  "pinned": [
   {
-   "id": 1231810,
+   "id": 1232058,
    "board": "notice",
-   "title": "12월 8일(화) 19:30 정기 라이브 방송 안내",
-   "date": "2026-12-08T12:00+09:00",
-   "tag": "방송",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1231810"
+   "title": "12월 9일(수) 정기 점검 안내",
+   "date": "2026-12-08T22:18+09:00",
+   "tag": "점검",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1232058"
+  },
+  {
+   "id": 1232028,
+   "board": "notice",
+   "title": "전투 및 성장 멤버십 10, 20일권 판매 종료 사전 안내",
+   "date": "2026-12-08T20:53+09:00",
+   "tag": "안내",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1232028"
   },
   {
    "id": 1230559,
@@ -380,11 +388,11 @@
   }
  ],
  "maintenance": {
-  "title": "11월 26일(목) 임시 점검 안내",
-  "kind": "임시",
-  "start": "2026-11-26T07:00+09:00",
-  "end": "2026-11-26T10:00+09:00",
-  "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1225158"
+  "title": "12월 9일(수) 정기 점검 안내",
+  "kind": "정기",
+  "start": "2026-12-09T07:30+09:00",
+  "end": "2026-12-09T10:00+09:00",
+  "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1232058"
  },
  "coupons": [
   {
@@ -440,7 +448,7 @@
    "title": "[도깨비의 세계] 7시30분 공식라방대기  70만찍었다  ㅋ_ㅋ 5.6공  6돌파 7개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
    "channel": "깨비야",
    "date": "2026-12-09T02:32+09:00",
-   "views": 28420,
+   "views": 28339,
    "official": false
   },
   {
@@ -448,7 +456,7 @@
    "title": "[도깨비의세계] 7시반 공식방송 같이보시죠! [무소과금 꿀팁가이드]",
    "channel": "투즈TV",
    "date": "2026-12-09T00:31+09:00",
-   "views": 24634,
+   "views": 24966,
    "official": false
   },
   {
@@ -456,7 +464,7 @@
    "title": "[도깨비의세계] 7:30분 공식 라방 대기 - 내일 큰거올까요? 집중의 장 열어보겠습니다! / 쵸피 무이1",
    "channel": "쵸튜브[쵸피]",
    "date": "2026-12-08T23:27+09:00",
-   "views": 24846,
+   "views": 25120,
    "official": false
   },
   {
@@ -464,7 +472,7 @@
    "title": "[도깨비의 세계] 100강 실화냐... 바뀌게될 성장메타 [12.09 업데이트 미리보기+공식방송 총정리]",
    "channel": "투즈TV",
    "date": "2026-12-08T22:53+09:00",
-   "views": 18722,
+   "views": 28281,
    "official": false
   },
   {
@@ -472,7 +480,7 @@
    "title": "[도깨비의세계] 📢중요 - 장비, 도술 100강까지 확장 / PVP 사냥터와 도술 리뉴얼 - 12.8 공식라방 정리",
    "channel": "쵸튜브[쵸피]",
    "date": "2026-12-08T21:50+09:00",
-   "views": 12282,
+   "views": 17095,
    "official": false
   },
   {
@@ -480,7 +488,7 @@
    "title": "도깨비 무과금 생방송 요약 26가지 - 10만 금전 모으자 + 100강화?!",
    "channel": "도모",
    "date": "2026-12-08T21:00+09:00",
-   "views": 21305,
+   "views": 26253,
    "official": false
   },
   {
@@ -488,7 +496,7 @@
    "title": "도깨비의세계 LIVE 👾 [26.12.08]",
    "channel": "도깨비의세계 공식",
    "date": "2026-12-08T20:55+09:00",
-   "views": 69992,
+   "views": 70935,
    "official": true
   },
   {
@@ -496,7 +504,7 @@
    "title": "[천상비m2] 3시 정식오픈 달려봅니다 / 2부 도깨비의세계 공식방송 7:30분 [무소과금 꿀팁가이드]",
    "channel": "투즈TV",
    "date": "2026-12-08T20:50+09:00",
-   "views": 22447,
+   "views": 22402,
    "official": false
   },
   {
@@ -504,7 +512,7 @@
    "title": "[도깨비의세계] 경단 200만 코앞 / 내면의길 스펙업좀 할게요~ [무소과금 꿀팁가이드]",
    "channel": "투즈TV",
    "date": "2026-12-08T04:04+09:00",
-   "views": 35734,
+   "views": 35557,
    "official": false
   },
   {
@@ -512,7 +520,7 @@
    "title": "[도깨비의세계] 🚨결국 미쳐버렸습니다.. 전재산 털어서 무기 7돌ㅋㅋ(깨돈깨산)",
    "channel": "깨비야",
    "date": "2026-12-07T20:43+09:00",
-   "views": 26381,
+   "views": 26731,
    "official": false
   },
   {
@@ -520,7 +528,7 @@
    "title": "도깨비 무과금 주파덱 용맹 6돌 공략 4가지 - 어디에 넣어야 할까?",
    "channel": "도모",
    "date": "2026-12-07T20:23+09:00",
-   "views": 18913,
+   "views": 19150,
    "official": false
   },
   {
@@ -528,7 +536,7 @@
    "title": "도깨비 무과금 공략 12가지 - 정기단 → 천요석 / 도술 최대 레벨 확장 / 장비 신규 부위 / 장비 신규 등급 등등",
    "channel": "도모",
    "date": "2026-12-07T16:53+09:00",
-   "views": 25516,
+   "views": 25515,
    "official": false
   },
   {
@@ -536,7 +544,7 @@
    "title": "[도깨비의 세계] 황천의 부름...ㅋ_ㅋ 5.4공  68만투력6돌파 7개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
    "channel": "깨비야",
    "date": "2026-12-06T20:26+09:00",
-   "views": 30960,
+   "views": 30976,
    "official": false
   },
   {
@@ -544,7 +552,7 @@
    "title": "[도깨비의 세계]무기7돌파 간지나긴하네  ㅋ_ㅋ 5.4공  67만투력6돌파 7개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
    "channel": "깨비야",
    "date": "2026-12-05T22:00+09:00",
-   "views": 32378,
+   "views": 32399,
    "official": false
   },
   {
@@ -552,7 +560,7 @@
    "title": "[도깨비의세계] 50~60만 투력 이상 꼭 챙겨야 할 스펙업 TOP3!🔰695K 상위 사냥터 진입 가이드[월식,환상술,기운발현]",
    "channel": "깨비야",
    "date": "2026-12-05T20:04+09:00",
-   "views": 55996,
+   "views": 56372,
    "official": false
   },
   {
@@ -560,7 +568,7 @@
    "title": "도깨비 무과금 공략 6가지 - 단일덱 + 별조각 + 문파 상점 + 주파덱 + 용맹 6돌 도전 등등",
    "channel": "도모",
    "date": "2026-12-05T16:24+09:00",
-   "views": 30035,
+   "views": 30149,
    "official": false
   },
   {
@@ -568,7 +576,7 @@
    "title": "[도깨비의 세계]거 명수아조씨 황천의부름 떡상 기대할께요ㅋ_ㅋ 5.2공  67만투력6돌파 7개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
    "channel": "깨비야",
    "date": "2026-12-05T00:04+09:00",
-   "views": 29752,
+   "views": 29764,
    "official": false
   },
   {
@@ -576,7 +584,7 @@
    "title": "[도깨비의 세계] 무소과금 60만까지 효율적인 스펙업순서 가이드 10가지 총정리",
    "channel": "투즈TV",
    "date": "2026-12-04T19:41+09:00",
-   "views": 61441,
+   "views": 61682,
    "official": false
   },
   {
@@ -584,7 +592,7 @@
    "title": "[도깨비의세계] 8전설템 695가기위한 노력중... 64만 달성 [무소과금 꿀팁가이드]",
    "channel": "투즈TV",
    "date": "2026-12-04T19:39+09:00",
-   "views": 23736,
+   "views": 23741,
    "official": false
   },
   {
@@ -592,7 +600,7 @@
    "title": "도깨비 무과금 사냥터 이동 공략 6가지 - 언제 이동하면 좋을까?",
    "channel": "도모",
    "date": "2026-12-04T19:19+09:00",
-   "views": 20899,
+   "views": 20917,
    "official": false
   },
   {
@@ -600,7 +608,7 @@
    "title": "[도깨비의세계] 도깨비 리포트 12월호 | \"저 아트 아닌데요~?\"🎤",
    "channel": "도깨비의세계 공식",
    "date": "2026-12-04T15:00+09:00",
-   "views": 2836,
+   "views": 2848,
    "official": true
   },
   {
@@ -608,7 +616,7 @@
    "title": "[도깨비의 세계]신섭어떠신가요? 695k안정권  진입ㅋ_ㅋ 5.2공  65만투력6돌파 7개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
    "channel": "깨비야",
    "date": "2026-12-04T01:35+09:00",
-   "views": 37848,
+   "views": 37887,
    "official": false
   },
   {
@@ -616,7 +624,7 @@
    "title": "[도깨비의 세계] 승천의탑 21층~25층까지 최저스펙 완벽공략",
    "channel": "투즈TV",
    "date": "2026-12-03T19:52+09:00",
-   "views": 47286,
+   "views": 47594,
    "official": false
   },
   {
@@ -624,9 +632,9 @@
    "title": "무과금 도깨비 필수 공략 10가지 - 돌파 순서, 도술 순서, 천요석 제작, 장비 제작, 금전 사용처, 12월 도술 밸런스 패치 대비",
    "channel": "도모",
    "date": "2026-12-03T17:15+09:00",
-   "views": 41495,
+   "views": 41749,
    "official": false
   }
  ],
- "updated_at": "2026-12-09T03:40+09:00"
+ "updated_at": "2026-12-09T09:27+09:00"
 }

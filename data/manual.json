@@ -70,6 +70,12 @@
    "start": "2026-12-23T05:00+09:00",
    "end": "2026-12-30T05:00+09:00",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=update&id=1232267"
+  },
+  {
+   "name": "정기 점검 보상 (접속 시 우편 지급)",
+   "start": "2026-12-09T10:00+09:00",
+   "end": "2026-12-09T23:59+09:00",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1232295"
   }
  ],
  "guild_schedule_help": "홈 '이번 주 전투 일정' 카드. wday: 0=일 … 6=토 (여러 요일이면 wdays 배열 + days 표시 문구), time: KST HH:MM, dur: 진행 중으로 표시할 분(선택).",
@@ -139,5 +145,5 @@
    "깊은 곳 주간 임무"
   ]
  },
- "reviewed_until": "2026-12-09T09:36+09:00"
+ "reviewed_until": "2026-12-09T10:02+09:00"
 }

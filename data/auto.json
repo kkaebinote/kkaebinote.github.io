@@ -1,6 +1,158 @@
 {
  "notices": [
   {
+   "id": 1242708,
+   "board": "notice",
+   "title": "미니 게임: 경단 만들기 이용 임시 차단 안내",
+   "date": "2026-12-23T10:47+09:00",
+   "tag": "안내",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1242708"
+  },
+  {
+   "id": 1242645,
+   "board": "notice",
+   "title": "12월 23일(수) 정기 점검 완료 및 보상 지급 안내",
+   "date": "2026-12-23T08:01+09:00",
+   "tag": "보상",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1242645"
+  },
+  {
+   "id": 1242626,
+   "board": "event",
+   "title": "메리 도깨비마스! 트리 앞에서 찰칵! (~12/31 23:59)",
+   "date": "2026-12-23T07:41+09:00",
+   "tag": "이벤트",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242626"
+  },
+  {
+   "id": 1242623,
+   "board": "event",
+   "title": "타바로성의 모닥불 초대장 이벤트 (~27/1/3 23:59)",
+   "date": "2026-12-23T07:39+09:00",
+   "tag": "이벤트",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242623"
+  },
+  {
+   "id": 1242612,
+   "board": "update",
+   "title": "12월 23일(수) 업데이트 안내",
+   "date": "2026-12-23T07:24+09:00",
+   "tag": "업데이트",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=update&id=1242612"
+  },
+  {
+   "id": 1242610,
+   "board": "event",
+   "title": "혹한의 수련장 (~27/1/6 정기 점검 전)",
+   "date": "2026-12-23T07:19+09:00",
+   "tag": "점검",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242610"
+  },
+  {
+   "id": 1242609,
+   "board": "event",
+   "title": "성탄 주화 교환 상점 (~27/1/6 정기 점검 전)",
+   "date": "2026-12-23T07:19+09:00",
+   "tag": "점검",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242609"
+  },
+  {
+   "id": 1242608,
+   "board": "notice",
+   "title": "12월 23일(수) 점검 후 변경되는 확률 정보 안내",
+   "date": "2026-12-23T07:18+09:00",
+   "tag": "확률",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1242608"
+  },
+  {
+   "id": 1242607,
+   "board": "event",
+   "title": "도깨비의 보은 패스 (~27/1/6 정기 점검 전)",
+   "date": "2026-12-23T07:18+09:00",
+   "tag": "점검",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242607"
+  },
+  {
+   "id": 1242605,
+   "board": "event",
+   "title": "든든한 성장 출석부 (~27/1/6 정기 점검 전)",
+   "date": "2026-12-23T07:18+09:00",
+   "tag": "점검",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242605"
+  },
+  {
+   "id": 1242604,
+   "board": "event",
+   "title": "한 해의 끝, 감사의 선물 (~27/1/6 정기 점검 전)",
+   "date": "2026-12-23T07:16+09:00",
+   "tag": "점검",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242604"
+  },
+  {
+   "id": 1242603,
+   "board": "event",
+   "title": "성탄절 특별 미션 (~27/1/6 4:59)",
+   "date": "2026-12-23T07:13+09:00",
+   "tag": "이벤트",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242603"
+  },
+  {
+   "id": 1242600,
+   "board": "event",
+   "title": "타바로에 찾아온 성탄절 (~27/1/6 4:59)",
+   "date": "2026-12-23T07:12+09:00",
+   "tag": "이벤트",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242600"
+  },
+  {
+   "id": 1242597,
+   "board": "event",
+   "title": "캠페인 미니 게임: 경단 만들기 시즌 5 (~12/29 23:59)",
+   "date": "2026-12-23T07:11+09:00",
+   "tag": "이벤트",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242597"
+  },
+  {
+   "id": 1242426,
+   "board": "notice",
+   "title": "[완료] 12월 23일(수) 정기 점검 안내",
+   "date": "2026-12-22T20:12+09:00",
+   "tag": "점검",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1242426"
+  },
+  {
+   "id": 1242078,
+   "board": "notice",
+   "title": "<52차> 비정상적인 게임 진행 관련 계정 제재 및 보호 조치 안내",
+   "date": "2026-12-21T18:08+09:00",
+   "tag": "제재",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1242078"
+  },
+  {
+   "id": 1241775,
+   "board": "event",
+   "title": "도깨비 총회에 함께해 주세요! (~12/24 23:59)",
+   "date": "2026-12-20T10:00+09:00",
+   "tag": "이벤트",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1241775"
+  },
+  {
+   "id": 1241383,
+   "board": "notice",
+   "title": "12월 18일(금) 임시 점검 완료 및 보상 지급 안내",
+   "date": "2026-12-18T19:02+09:00",
+   "tag": "보상",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1241383"
+  },
+  {
+   "id": 1241116,
+   "board": "notice",
+   "title": "[완료][내용추가] 12월 18일(금) 임시 점검 안내",
+   "date": "2026-12-18T17:20+09:00",
+   "tag": "점검",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1241116"
+  },
+  {
    "id": 1241024,
    "board": "notice",
    "title": "쇼케이스 티저 영상 공개 및 사전예약 안내",
@@ -11,7 +163,7 @@
   {
    "id": 1240678,
    "board": "event",
-   "title": "눈싸움 대전 즐기고 선물도 받아 가세요! (~12/22 23:59)",
+   "title": "[기간연장] 눈싸움 대전 즐기고 선물도 받아 가세요! (~12/29 23:59)",
    "date": "2026-12-17T16:30+09:00",
    "tag": "이벤트",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1240678"
@@ -161,167 +313,31 @@
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1238263"
   },
   {
-   "id": 1236724,
-   "board": "notice",
-   "title": "[링크추가] 12월 12일(토) 19:00 [제1회] 도트 패션쇼 라이브 방송 안내",
-   "date": "2026-12-11T16:30+09:00",
-   "tag": "방송",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1236724"
-  },
-  {
-   "id": 1236390,
-   "board": "notice",
-   "title": "12월 11일(금) 임시 점검 완료 및 보상 지급 안내",
-   "date": "2026-12-11T09:51+09:00",
-   "tag": "보상",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1236390"
-  },
-  {
-   "id": 1235936,
-   "board": "notice",
-   "title": "[완료] 12월 11일(금) 임시 점검 안내",
-   "date": "2026-12-10T23:23+09:00",
-   "tag": "점검",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1235936"
-  },
-  {
-   "id": 1235232,
-   "board": "notice",
-   "title": "문제 수정 및 개선 완료 내역 안내 [26/12/17 11:17 최신화]",
-   "date": "2026-12-10T15:44+09:00",
-   "tag": "보상",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1235232"
-  },
-  {
-   "id": 10859,
-   "board": "notice",
-   "title": "확인된 문제 및 개선사항 제보 통합 안내 [26/12/17 10:00 최신화]",
-   "date": "2026-12-10T15:44+09:00",
-   "tag": "안내",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=10859"
-  },
-  {
-   "id": 1232468,
-   "board": "notice",
-   "title": "[정상화] iOS(애플) 결제 진행 불가 현상 안내",
-   "date": "2026-12-09T10:57+09:00",
-   "tag": "안내",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1232468"
-  },
-  {
-   "id": 1232295,
-   "board": "notice",
-   "title": "12월 9일(수) 정기 점검 완료 및 보상 지급 안내",
-   "date": "2026-12-09T10:02+09:00",
-   "tag": "보상",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1232295"
-  },
-  {
    "id": 1232298,
    "board": "event",
    "title": "숨은 낱말 찾기! 도사님의 선택은? (~12/15 23:59)",
    "date": "2026-12-09T10:00+09:00",
    "tag": "이벤트",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1232298"
-  },
-  {
-   "id": 1232267,
-   "board": "update",
-   "title": "[내용수정] 12월 9일(수) 업데이트 안내",
-   "date": "2026-12-09T09:36+09:00",
-   "tag": "업데이트",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=update&id=1232267"
-  },
-  {
-   "id": 1232275,
-   "board": "event",
-   "title": "캠페인 미니 게임: 경단 만들기 시즌 4 (~12/15 23:59)",
-   "date": "2026-12-09T09:35+09:00",
-   "tag": "이벤트",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1232275"
-  },
-  {
-   "id": 1232274,
-   "board": "event",
-   "title": "[내용수정]글자 조각 수집 이벤트 (~12/16 4:59)",
-   "date": "2026-12-09T09:35+09:00",
-   "tag": "이벤트",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1232274"
-  },
-  {
-   "id": 1232269,
-   "board": "event",
-   "title": "도깨비의 보은 패스 (~12/23 정기 점검 전)",
-   "date": "2026-12-09T09:35+09:00",
-   "tag": "점검",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1232269"
-  },
-  {
-   "id": 1232271,
-   "board": "event",
-   "title": "매일 쌓는 성장 출석부 (~12/23 정기 점검 전)",
-   "date": "2026-12-09T09:35+09:00",
-   "tag": "점검",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1232271"
-  },
-  {
-   "id": 1230770,
-   "board": "event",
-   "title": "도깨비의세계 도사님들과 함께하는 크리스마스 특별한 기부 (~12/16 정기 점검 전)",
-   "date": "2026-12-08T21:15+09:00",
-   "tag": "점검",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1230770"
-  },
-  {
-   "id": 1229415,
-   "board": "update",
-   "title": "[내용추가] 12월 2일(수) 업데이트 안내",
-   "date": "2026-12-02T09:48+09:00",
-   "tag": "업데이트",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=update&id=1229415"
-  },
-  {
-   "id": 1229416,
-   "board": "event",
-   "title": "온천 여행 떠나실 효심 가득한 도사님을 찾습니다! (~12/15 23:59)",
-   "date": "2026-12-02T09:45+09:00",
-   "tag": "이벤트",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1229416"
-  },
-  {
-   "id": 1229412,
-   "board": "event",
-   "title": "캠페인 미니 게임: 경단 만들기 시즌 3 (~12/8 23:59)",
-   "date": "2026-12-02T09:44+09:00",
-   "tag": "이벤트",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1229412"
-  },
-  {
-   "id": 1229411,
-   "board": "event",
-   "title": "의좋은 형제 돕기 (~12/16 정기 점검 전)",
-   "date": "2026-12-02T09:42+09:00",
-   "tag": "점검",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1229411"
-  },
-  {
-   "id": 1229410,
-   "board": "event",
-   "title": "타바로 성 겨울나기 (~12/16 정기 점검 전)",
-   "date": "2026-12-02T09:41+09:00",
-   "tag": "점검",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1229410"
-  },
-  {
-   "id": 1229409,
-   "board": "event",
-   "title": "월동 준비 패스 (~12/16 정기 점검 전)",
-   "date": "2026-12-02T09:41+09:00",
-   "tag": "점검",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1229409"
   }
  ],
  "pinned": [
+  {
+   "id": 1242708,
+   "board": "notice",
+   "title": "미니 게임: 경단 만들기 이용 임시 차단 안내",
+   "date": "2026-12-23T10:47+09:00",
+   "tag": "안내",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1242708"
+  },
+  {
+   "id": 1242645,
+   "board": "notice",
+   "title": "12월 23일(수) 정기 점검 완료 및 보상 지급 안내",
+   "date": "2026-12-23T08:01+09:00",
+   "tag": "보상",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1242645"
+  },
   {
    "id": 1241024,
    "board": "notice",
@@ -393,11 +409,6 @@
  "coupon_source": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=13991",
  "events": [
   {
-   "name": "캠페인 미니 게임: 경단 만들기 시즌 3",
-   "end": "2026-12-08T23:59+09:00",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1229412"
-  },
-  {
    "name": "숨은 낱말 찾기! 도사님의 선택은?",
    "end": "2026-12-15T23:59+09:00",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1232298"
@@ -408,33 +419,66 @@
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1232275"
   },
   {
-   "name": "온천 여행 떠나실 효심 가득한 도사님을 찾습니다!",
-   "end": "2026-12-15T23:59+09:00",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1229416"
-  },
-  {
    "name": "글자 조각 수집 이벤트",
    "end": "2026-12-16T04:59+09:00",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1232274"
   },
   {
-   "name": "눈싸움 대전 즐기고 선물도 받아 가세요!",
-   "end": "2026-12-22T23:59+09:00",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1240678"
-  },
-  {
    "name": "캠페인 미니 게임: 신수팡 시즌 1",
    "end": "2026-12-22T23:59+09:00",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1239403"
+  },
+  {
+   "name": "도깨비 총회에 함께해 주세요!",
+   "end": "2026-12-24T23:59+09:00",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1241775"
+  },
+  {
+   "name": "캠페인 미니 게임: 경단 만들기 시즌 5",
+   "end": "2026-12-29T23:59+09:00",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242597"
+  },
+  {
+   "name": "눈싸움 대전 즐기고 선물도 받아 가세요!",
+   "end": "2026-12-29T23:59+09:00",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1240678"
+  },
+  {
+   "name": "메리 도깨비마스! 트리 앞에서 찰칵!",
+   "end": "2026-12-31T23:59+09:00",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242626"
+  },
+  {
+   "name": "타바로성의 모닥불 초대장 이벤트",
+   "end": "2027-01-03T23:59+09:00",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242623"
+  },
+  {
+   "name": "성탄절 특별 미션",
+   "end": "2027-01-06T04:59+09:00",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242603"
+  },
+  {
+   "name": "타바로에 찾아온 성탄절",
+   "end": "2027-01-06T04:59+09:00",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1242600"
   }
  ],
  "videos": [
+  {
+   "id": "HPbwliluOTE",
+   "title": "[도깨비의세계] 업데이트 살펴보기! 강타검으로 바꿧습니다! / 쵸피 무이1",
+   "channel": "쵸튜브[쵸피]",
+   "date": "2026-12-23T12:23+09:00",
+   "views": 26542,
+   "official": false
+  },
   {
    "id": "5PEL_0HRn1g",
    "title": "[도깨비의세계] 전설가호 획득의 기회 - 업뎃후 꼭 해야할일 / 이벤트던전 도술, 보물상자 위치등",
    "channel": "쵸튜브[쵸피]",
    "date": "2026-12-23T11:03+09:00",
-   "views": 1352,
+   "views": 7102,
    "official": false
   },
   {
@@ -442,23 +486,7 @@
    "title": "도깨비 무과금 업뎃 총 공략 - 이벤트 비경 도술 + 타바로 선물상자 찾기 + 구매 순서 등등",
    "channel": "도모",
    "date": "2026-12-23T10:09+09:00",
-   "views": 2899,
-   "official": false
-  },
-  {
-   "id": "YqgSLGvckXQ",
-   "title": "[도깨비의 세계] 이벤트비경 '혹한의수련장' 43마리 셋팅법 공략",
-   "channel": "투즈TV",
-   "date": "2026-12-23T09:59+09:00",
-   "views": 1365,
-   "official": false
-  },
-  {
-   "id": "HPbwliluOTE",
-   "title": "[도깨비의세계] 업데이트 살펴보기! 강타검으로 바꿧습니다! / 쵸피 무이1",
-   "channel": "쵸튜브[쵸피]",
-   "date": "2026-12-23T07:59+09:00",
-   "views": 13355,
+   "views": null,
    "official": false
   },
   {
@@ -466,7 +494,7 @@
    "title": "[도깨비의세계] 업데이트 리뷰 / 이벤트가 넘쳐나네요 [무소과금 꿀팁가이드]",
    "channel": "투즈TV",
    "date": "2026-12-23T07:56+09:00",
-   "views": 10907,
+   "views": null,
    "official": false
   },
   {
@@ -474,23 +502,7 @@
    "title": "[도깨비의 세계] 하..잠결에 요령서 날려버렸다..大강타시대ㅋ_ㅋ95만투력 6.5공  6돌파 8개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
    "channel": "깨비야",
    "date": "2026-12-23T07:28+09:00",
-   "views": 24284,
-   "official": false
-  },
-  {
-   "id": "x4iwKlC4Ibk",
-   "title": "[도깨비의 세계] 70만투력 이후 뭘 해야 할까?🔰70~90만전투력 성장 가이드 총 정리(무기변경,조화의 파동,각성,유물수집,강화등)",
-   "channel": "깨비야",
-   "date": "2026-12-23T00:38+09:00",
-   "views": 17438,
-   "official": false
-  },
-  {
-   "id": "73Hdwcmo0gM",
-   "title": "[도깨비의 세계] 업뎃전 체크리스트 / 성탄절 금옥이상자 / 흑전상점 리뉴얼 [업데이트 미리보기]",
-   "channel": "투즈TV",
-   "date": "2026-12-22T22:44+09:00",
-   "views": 28248,
+   "views": null,
    "official": false
   },
   {
@@ -498,7 +510,7 @@
    "title": "도깨비 무과금 업데이트 읽어보기 - 금옥이 상자 + 흑전 리뉴얼 + 각종 이벤트",
    "channel": "도모",
    "date": "2026-12-22T20:43+09:00",
-   "views": 13192,
+   "views": null,
    "official": false
   },
   {
@@ -506,15 +518,7 @@
    "title": "도깨비 무과금 이번 주 절대 놓치면 안되는 11가지 체크!! - 금옥석, 곡옥, 도술 강화 요령서, 천요석 등등",
    "channel": "도모",
    "date": "2026-12-22T20:25+09:00",
-   "views": 20259,
-   "official": false
-  },
-  {
-   "id": "tCq2dv0PKwY",
-   "title": "[도깨비의 세계] 떡상한 강타검 vs 지팡이 + 고점 강타빌드 추천",
-   "channel": "투즈TV",
-   "date": "2026-12-22T20:24+09:00",
-   "views": 15303,
+   "views": null,
    "official": false
   },
   {
@@ -522,87 +526,31 @@
    "title": "[도깨비의세계] 1.05M 74마리 무기 바꿔볼게요 ㅎㅎ [무소과금 꿀팁가이드]",
    "channel": "투즈TV",
    "date": "2026-12-22T18:50+09:00",
-   "views": 29939,
+   "views": null,
    "official": false
   },
   {
-   "id": "vNFgTqjGNiU",
-   "title": "[도깨비의세계] 온천복 5분동안 유지되는 이유",
-   "channel": "도깨비의세계 공식",
-   "date": "2026-12-22T17:15+09:00",
-   "views": 2192,
-   "official": true
+   "id": "5ZrFj9QQrNw",
+   "title": "도깨비 무과금 105만 진입 계획 7가지 + 10만 금전까지 인증 1일차",
+   "channel": "도모",
+   "date": "2026-12-22T13:00+09:00",
+   "views": null,
+   "official": false
   },
   {
-   "id": "HvZNECbYaks",
-   "title": "[도깨비의세계] 이면 사냥터 입장법",
-   "channel": "도깨비의세계 공식",
-   "date": "2026-12-22T17:10+09:00",
-   "views": 907,
-   "official": true
+   "id": "pcoChLIfw3U",
+   "title": "도깨비 무과금 공략 7가지 - 조화의 파동 + 흑전으로 구입?!",
+   "channel": "도모",
+   "date": "2026-12-22T13:00+09:00",
+   "views": null,
+   "official": false
   },
   {
-   "id": "7tgn5i4rnFI",
-   "title": "[도깨비의세계] 사냥터 입장 제한 해제",
-   "channel": "도깨비의세계 공식",
-   "date": "2026-12-22T17:05+09:00",
-   "views": 1211,
-   "official": true
-  },
-  {
-   "id": "8JENqtITXpo",
-   "title": "[도깨비의세계] 신기 가루 상자 사냥터 드랍 추가",
-   "channel": "도깨비의세계 공식",
-   "date": "2026-12-22T17:05+09:00",
-   "views": 603,
-   "official": true
-  },
-  {
-   "id": "5oQY1FjN5r0",
-   "title": "[도깨비의세계] 대미지 폰트 2종 출시 눈꽃과 성탄절",
-   "channel": "도깨비의세계 공식",
-   "date": "2026-12-22T16:00+09:00",
-   "views": 1037,
-   "official": true
-  },
-  {
-   "id": "gcP_3tYEovc",
-   "title": "[도깨비의세계] 탈것 겨울 썰매 2종 출시",
-   "channel": "도깨비의세계 공식",
-   "date": "2026-12-22T16:00+09:00",
-   "views": 505,
-   "official": true
-  },
-  {
-   "id": "0a59HtUVC6U",
-   "title": "[도깨비의세계] 환영비무 진형등록과 전투 성향",
-   "channel": "도깨비의세계 공식",
-   "date": "2026-12-22T15:45+09:00",
-   "views": 986,
-   "official": true
-  },
-  {
-   "id": "Eq7faWD-wuw",
-   "title": "[도깨비의세계] 몬스터만 공격하는 법",
-   "channel": "도깨비의세계 공식",
-   "date": "2026-12-22T15:45+09:00",
-   "views": 1358,
-   "official": true
-  },
-  {
-   "id": "wNqYMKe-_uc",
-   "title": "[도깨비의세계] 사냥터 빈 곳 찾기",
-   "channel": "도깨비의세계 공식",
-   "date": "2026-12-22T15:30+09:00",
-   "views": 680,
-   "official": true
-  },
-  {
-   "id": "6ml35iuRTF0",
-   "title": "[도깨비의 세계] '조화의파동' 10만금전 가치있을까?🤔직접써본 성능 분석",
-   "channel": "투즈TV",
-   "date": "2026-12-22T10:32+09:00",
-   "views": 30042,
+   "id": "qfU-6ru5FWg",
+   "title": "[도깨비의 세계] 강타단 압승이네 도술 강화 60강 하나더 가야지.. ㅋ_ㅋ94만투력 6.5공  6돌파 8개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
+   "channel": "깨비야",
+   "date": "2026-12-22T13:00+09:00",
+   "views": null,
    "official": false
   },
   {
@@ -610,17 +558,105 @@
    "title": "[도깨비의세계] 😊 강타검의 대반전 실혐결과 - 1050k 72마리 달성",
    "channel": "쵸튜브[쵸피]",
    "date": "2026-12-22T08:00+09:00",
-   "views": 32594,
+   "views": 32824,
    "official": false
   },
   {
-   "id": "nxIXEQLbQGU",
-   "title": "[도깨비의세계] 신규 상위 재료 추가 이후🔰반드시 알아야 할 성장법 TOP8(강조덱,도술,연단술,강화,흑전,곡옥,금옥)",
+   "id": "PnNPV2tSxTE",
+   "title": "[도깨비의세계] 접기전에 꼭 보세요 / 패치후 복잡한 성장요소 정리- 연단술, 사냥터, 도술, 흑단상점",
+   "channel": "쵸튜브[쵸피]",
+   "date": "2026-12-21T15:16+09:00",
+   "views": 34566,
+   "official": false
+  },
+  {
+   "id": "gAoRsBPpuWk",
+   "title": "도깨비 무과금 10만 금전 모으는 이유 7가지 - 특별 도술 구입 결심!! (조화의 파동)",
+   "channel": "도모",
+   "date": "2026-12-21T13:00+09:00",
+   "views": null,
+   "official": false
+  },
+  {
+   "id": "5UgF2iaZX-M",
+   "title": "도깨비 무과금 무조건 사야하는 것! 절대로 제작하면 안되는 것! OO이 문제다",
+   "channel": "도모",
+   "date": "2026-12-21T13:00+09:00",
+   "views": null,
+   "official": false
+  },
+  {
+   "id": "fFWVbn_26BY",
+   "title": "[도깨비의세계] 사냥, 비경, 레이드, 환영비무 한방 프리셋 / 12.21 최신버전",
+   "channel": "쵸튜브[쵸피]",
+   "date": "2026-12-21T07:56+09:00",
+   "views": 43089,
+   "official": false
+  },
+  {
+   "id": "obxPA9Z7gy4",
+   "title": "[도깨비의세계] 강타 66강 완료 - 최종덱 쓰고 계신가요? / 쵸피 무이1",
+   "channel": "쵸튜브[쵸피]",
+   "date": "2026-12-20T20:08+09:00",
+   "views": 45024,
+   "official": false
+  },
+  {
+   "id": "jt0I_okg3OU",
+   "title": "도깨비 무과금 60개방 공략 8가지 - 금옥석 1개 + 도술 60강 + 분당 98마리!!",
+   "channel": "도모",
+   "date": "2026-12-20T13:00+09:00",
+   "views": null,
+   "official": false
+  },
+  {
+   "id": "rwEcSt0bEqU",
+   "title": "도깨비 무과금 필수 공략 16가지 - 이벤트 비경(단 3000개 ↑) + 흑전 상점 금옥석 160개 ↑",
+   "channel": "도모",
+   "date": "2026-12-20T13:00+09:00",
+   "views": null,
+   "official": false
+  },
+  {
+   "id": "aXJh-LGVyp0",
+   "title": "[도깨비의 세계] 조화의파동 좋네요 이벤트 비경 흑전교환 ㅋ_ㅋ92만투력 6.5공  6돌파 8개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
    "channel": "깨비야",
-   "date": "2026-12-22T00:38+09:00",
-   "views": 20306,
+   "date": "2026-12-20T13:00+09:00",
+   "views": null,
+   "official": false
+  },
+  {
+   "id": "5JTtvbtENJA",
+   "title": "[도깨비의세계] 💥미친덱입니다 - 전천후 최종 도술덱 공개 / 이대로만 따라하세요",
+   "channel": "쵸튜브[쵸피]",
+   "date": "2026-12-19T21:56+09:00",
+   "views": 62725,
+   "official": false
+  },
+  {
+   "id": "llo8mTSGYXI",
+   "title": "[도깨비의세계] 이벤트 비경 연구들어갑니다 [무소과금 꿀팁가이드]",
+   "channel": "투즈TV",
+   "date": "2026-12-19T13:00+09:00",
+   "views": null,
+   "official": false
+  },
+  {
+   "id": "_YVEucg-Ukg",
+   "title": "[도깨비의 세계] 일섬가격 떡상했네 신기가루가 세상 부족하다ㅋ_ㅋ 89만투력 6.4공  6돌파 8개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
+   "channel": "깨비야",
+   "date": "2026-12-19T13:00+09:00",
+   "views": null,
+   "official": false
+  },
+  {
+   "id": "6WG6dlN2OEM",
+   "title": "[도깨비의세계] 상위 사냥터 도술덱 - 1050k / 따라하기 힘듭니다",
+   "channel": "쵸튜브[쵸피]",
+   "date": "2026-12-19T08:54+09:00",
+   "views": 28139,
    "official": false
   }
  ],
- "updated_at": "2026-12-23T11:30+09:00"
+ "updated_at": "2026-12-23T13:42+09:00"
 }

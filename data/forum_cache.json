@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-18T14:01+09:00",
+ "saved_at": "2026-12-23T13:42+09:00",
  "source": "forum.kakaogames.com",
  "responses": {
   "boards/notice/list?size=20": {
@@ -18,6 +18,7 @@
     "operator_only": true,
     "play_check": true,
     "reportable": false,
+    "show_view_count": true,
     "title_max_len": 100,
     "use_comment": true,
     "use_meta": true,
@@ -30,7 +31,7 @@
    "last": false,
    "last_page_number": 14,
    "mode": "PAGE",
-   "next_last_post_id": 1232295,
+   "next_last_post_id": 1238263,
    "page": 1,
    "page_size": 20,
    "posts": [
@@ -39,14 +40,112 @@
      "author_kind": null,
      "author_name": "도깨비의세계",
      "board_id": 1,
-     "comment_count": 8,
+     "comment_count": 15,
+     "like_count": 0,
+     "post_id": 1242708,
+     "prefix": null,
+     "published_at": "2026-12-23 01:47:39",
+     "thumbnail_url": null,
+     "title": "미니 게임: 경단 만들기 이용 임시 차단 안내",
+     "view_count": 5541
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
+     "author_kind": null,
+     "author_name": "도깨비의세계",
+     "board_id": 1,
+     "comment_count": 6,
+     "like_count": 0,
+     "post_id": 1242645,
+     "prefix": null,
+     "published_at": "2026-12-22 23:01:34",
+     "thumbnail_url": null,
+     "title": "12월 23일(수) 정기 점검 완료 및 보상 지급 안내",
+     "view_count": 7988
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
+     "author_kind": null,
+     "author_name": "도깨비의세계",
+     "board_id": 1,
+     "comment_count": 1,
+     "like_count": 0,
+     "post_id": 1242608,
+     "prefix": null,
+     "published_at": "2026-12-22 22:18:59",
+     "thumbnail_url": null,
+     "title": "12월 23일(수) 점검 후 변경되는 확률 정보 안내",
+     "view_count": 1812
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
+     "author_kind": null,
+     "author_name": "도깨비의세계",
+     "board_id": 1,
+     "comment_count": 77,
+     "like_count": 0,
+     "post_id": 1242426,
+     "prefix": null,
+     "published_at": "2026-12-22 11:12:25",
+     "thumbnail_url": null,
+     "title": "[완료] 12월 23일(수) 정기 점검 안내",
+     "view_count": 50588
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
+     "author_kind": null,
+     "author_name": "도깨비의세계",
+     "board_id": 1,
+     "comment_count": 0,
+     "like_count": 0,
+     "post_id": 1242078,
+     "prefix": null,
+     "published_at": "2026-12-21 09:08:04",
+     "thumbnail_url": null,
+     "title": "<52차> 비정상적인 게임 진행 관련 계정 제재 및 보호 조치 안내",
+     "view_count": 4219
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
+     "author_kind": null,
+     "author_name": "도깨비의세계",
+     "board_id": 1,
+     "comment_count": 24,
+     "like_count": 0,
+     "post_id": 1241383,
+     "prefix": null,
+     "published_at": "2026-12-18 10:02:15",
+     "thumbnail_url": null,
+     "title": "12월 18일(금) 임시 점검 완료 및 보상 지급 안내",
+     "view_count": 19856
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
+     "author_kind": null,
+     "author_name": "도깨비의세계",
+     "board_id": 1,
+     "comment_count": 161,
+     "like_count": 0,
+     "post_id": 1241116,
+     "prefix": null,
+     "published_at": "2026-12-18 08:20:47",
+     "thumbnail_url": null,
+     "title": "[완료][내용추가] 12월 18일(금) 임시 점검 안내",
+     "view_count": 47592
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
+     "author_kind": null,
+     "author_name": "도깨비의세계",
+     "board_id": 1,
+     "comment_count": 57,
      "like_count": 0,
      "post_id": 1241024,
      "prefix": null,
      "published_at": "2026-12-18 03:38:55",
      "thumbnail_url": null,
      "title": "쇼케이스 티저 영상 공개 및 사전예약 안내",
-     "view_count": 783
+     "view_count": 26003
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -60,7 +159,7 @@
      "published_at": "2026-12-17 00:46:11",
      "thumbnail_url": null,
      "title": "12월 17일(목) 임시 점검 완료 및 보상 지급 안내",
-     "view_count": 8215
+     "view_count": 14852
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -74,7 +173,7 @@
      "published_at": "2026-12-17 00:38:37",
      "thumbnail_url": null,
      "title": "12월 17일(목) 임시 점검 후 변경되는 확률 정보 안내",
-     "view_count": 2960
+     "view_count": 7634
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -88,7 +187,7 @@
      "published_at": "2026-12-16 16:03:35",
      "thumbnail_url": null,
      "title": "[완료][내용추가] 12월 17일(목) 임시 점검 안내",
-     "view_count": 50778
+     "view_count": 53524
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -102,7 +201,7 @@
      "published_at": "2026-12-16 07:00:18",
      "thumbnail_url": null,
      "title": "[링크추가] 12월 16일(수) 19:00 도깨비 뉴스 진행 안내",
-     "view_count": 11120
+     "view_count": 11731
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -116,21 +215,21 @@
      "published_at": "2026-12-16 06:51:57",
      "thumbnail_url": null,
      "title": "카카오페이와 함께하는 App Store 12월 결제 프로모션 안내",
-     "view_count": 4655
+     "view_count": 5101
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
      "author_kind": null,
      "author_name": "도깨비의세계",
      "board_id": 1,
-     "comment_count": 45,
+     "comment_count": 47,
      "like_count": 0,
      "post_id": 1239583,
      "prefix": null,
      "published_at": "2026-12-16 02:48:51",
      "thumbnail_url": null,
      "title": "[링크추가] 12월 16일(수) 12:30 긴급 라이브 방송 안내",
-     "view_count": 12616
+     "view_count": 13123
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -144,7 +243,7 @@
      "published_at": "2026-12-16 00:00:55",
      "thumbnail_url": null,
      "title": "12월 16일(수) 정기 점검 완료 및 보상 지급 안내",
-     "view_count": 10101
+     "view_count": 10688
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -158,7 +257,7 @@
      "published_at": "2026-12-15 23:43:45",
      "thumbnail_url": null,
      "title": "12월 16일(수) 점검 후 변경되는 확률 정보 안내",
-     "view_count": 2366
+     "view_count": 2597
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -172,7 +271,7 @@
      "published_at": "2026-12-15 12:37:09",
      "thumbnail_url": null,
      "title": "[완료] 12월 16일(수) 정기 점검 안내",
-     "view_count": 59405
+     "view_count": 60636
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -186,7 +285,7 @@
      "published_at": "2026-12-15 10:16:12",
      "thumbnail_url": null,
      "title": "전설 등급 장비 거래소 등록 조건 변경 및 장비 환원 기능 추가 사전 안내",
-     "view_count": 8517
+     "view_count": 8804
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -200,7 +299,7 @@
      "published_at": "2026-12-15 02:59:49",
      "thumbnail_url": null,
      "title": "[링크추가] 12월 15일(화) 19:00 정기 라이브 방송 안내",
-     "view_count": 8020
+     "view_count": 8249
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -214,105 +313,7 @@
      "published_at": "2026-12-14 08:15:23",
      "thumbnail_url": null,
      "title": "<51차> 비정상적인 게임 진행 관련 계정 제재 및 보호 조치 안내",
-     "view_count": 3590
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
-     "author_kind": null,
-     "author_name": "도깨비의세계",
-     "board_id": 1,
-     "comment_count": 12,
-     "like_count": 0,
-     "post_id": 1236724,
-     "prefix": null,
-     "published_at": "2026-12-11 07:30:36",
-     "thumbnail_url": null,
-     "title": "[링크추가] 12월 12일(토) 19:00 [제1회] 도트 패션쇼 라이브 방송 안내",
-     "view_count": 12969
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
-     "author_kind": null,
-     "author_name": "도깨비의세계",
-     "board_id": 1,
-     "comment_count": 13,
-     "like_count": 0,
-     "post_id": 1236390,
-     "prefix": null,
-     "published_at": "2026-12-11 00:51:19",
-     "thumbnail_url": null,
-     "title": "12월 11일(금) 임시 점검 완료 및 보상 지급 안내",
-     "view_count": 13323
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
-     "author_kind": null,
-     "author_name": "도깨비의세계",
-     "board_id": 1,
-     "comment_count": 93,
-     "like_count": 0,
-     "post_id": 1235936,
-     "prefix": null,
-     "published_at": "2026-12-10 14:23:23",
-     "thumbnail_url": null,
-     "title": "[완료] 12월 11일(금) 임시 점검 안내",
-     "view_count": 32964
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
-     "author_kind": null,
-     "author_name": "도깨비의세계",
-     "board_id": 1,
-     "comment_count": 10,
-     "like_count": 0,
-     "post_id": 1235232,
-     "prefix": null,
-     "published_at": "2026-12-10 06:44:41",
-     "thumbnail_url": null,
-     "title": "문제 수정 및 개선 완료 내역 안내 [26/12/17 11:17 최신화]",
-     "view_count": 16906
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
-     "author_kind": null,
-     "author_name": "도깨비의세계",
-     "board_id": 1,
-     "comment_count": 687,
-     "like_count": 0,
-     "post_id": 10859,
-     "prefix": null,
-     "published_at": "2026-12-10 06:44:00",
-     "thumbnail_url": null,
-     "title": "확인된 문제 및 개선사항 제보 통합 안내 [26/12/17 10:00 최신화]",
-     "view_count": 163415
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
-     "author_kind": null,
-     "author_name": "도깨비의세계",
-     "board_id": 1,
-     "comment_count": 0,
-     "like_count": 0,
-     "post_id": 1232468,
-     "prefix": null,
-     "published_at": "2026-12-09 01:57:02",
-     "thumbnail_url": null,
-     "title": "[정상화] iOS(애플) 결제 진행 불가 현상 안내",
-     "view_count": 4261
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
-     "author_kind": null,
-     "author_name": "도깨비의세계",
-     "board_id": 1,
-     "comment_count": 5,
-     "like_count": 0,
-     "post_id": 1232295,
-     "prefix": null,
-     "published_at": "2026-12-09 01:02:31",
-     "thumbnail_url": null,
-     "title": "12월 9일(수) 정기 점검 완료 및 보상 지급 안내",
-     "view_count": 10074
+     "view_count": 3816
     }
    ]
   },
@@ -332,6 +333,7 @@
     "operator_only": true,
     "play_check": true,
     "reportable": false,
+    "show_view_count": true,
     "title_max_len": 100,
     "use_comment": true,
     "use_meta": true,
@@ -339,7 +341,7 @@
     "use_reaction": false,
     "use_reply": false
    },
-   "count": 12,
+   "count": 13,
    "has_next": false,
    "last": true,
    "last_page_number": 1,
@@ -353,14 +355,28 @@
      "author_kind": null,
      "author_name": "도깨비의세계",
      "board_id": 11,
-     "comment_count": 25,
+     "comment_count": 19,
+     "like_count": 0,
+     "post_id": 1242612,
+     "prefix": null,
+     "published_at": "2026-12-22 22:24:43",
+     "thumbnail_url": null,
+     "title": "12월 23일(수) 업데이트 안내",
+     "view_count": 12703
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
+     "author_kind": null,
+     "author_name": "도깨비의세계",
+     "board_id": 11,
+     "comment_count": 26,
      "like_count": 0,
      "post_id": 1239397,
      "prefix": null,
      "published_at": "2026-12-15 23:50:07",
      "thumbnail_url": null,
      "title": "[내용추가] 12월 16일(수) 업데이트 안내",
-     "view_count": 28492
+     "view_count": 42990
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -374,7 +390,7 @@
      "published_at": "2026-12-09 00:36:38",
      "thumbnail_url": null,
      "title": "[내용수정] 12월 9일(수) 업데이트 안내",
-     "view_count": 35847
+     "view_count": 43287
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -388,7 +404,7 @@
      "published_at": "2026-12-02 00:48:28",
      "thumbnail_url": null,
      "title": "[내용추가] 12월 2일(수) 업데이트 안내",
-     "view_count": 52199
+     "view_count": 59390
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -402,7 +418,7 @@
      "published_at": "2026-11-25 00:35:04",
      "thumbnail_url": null,
      "title": "[내용추가] 11월 25일(수) 업데이트 안내",
-     "view_count": 53688
+     "view_count": 60616
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -416,7 +432,7 @@
      "published_at": "2026-11-18 01:58:54",
      "thumbnail_url": null,
      "title": "[내용수정] 11월 18일(수) 업데이트 안내",
-     "view_count": 72512
+     "view_count": 79050
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -430,7 +446,7 @@
      "published_at": "2026-11-11 01:51:44",
      "thumbnail_url": null,
      "title": "[내용추가] 11월 11일(수) 업데이트 안내",
-     "view_count": 73601
+     "view_count": 73714
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -444,7 +460,7 @@
      "published_at": "2026-11-04 00:39:55",
      "thumbnail_url": null,
      "title": "[내용수정] 11월 4일(수) 업데이트 안내",
-     "view_count": 78745
+     "view_count": 78844
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -458,7 +474,7 @@
      "published_at": "2026-10-31 03:10:19",
      "thumbnail_url": null,
      "title": "[내용추가] 10월 31일(토) 업데이트 안내",
-     "view_count": 46316
+     "view_count": 46382
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -472,7 +488,7 @@
      "published_at": "2026-10-28 00:49:37",
      "thumbnail_url": null,
      "title": "[내용추가] 10월 28일(수) 업데이트 안내",
-     "view_count": 67457
+     "view_count": 67536
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -486,7 +502,7 @@
      "published_at": "2026-10-21 00:11:58",
      "thumbnail_url": null,
      "title": "10월 21일(수) 업데이트 안내",
-     "view_count": 78752
+     "view_count": 78871
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -500,7 +516,7 @@
      "published_at": "2026-10-21 00:06:30",
      "thumbnail_url": null,
      "title": "[내용추가] 10월 21일(수) 도술 밸런스 조정 상세 안내",
-     "view_count": 47323
+     "view_count": 47420
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -514,7 +530,7 @@
      "published_at": "2026-10-14 01:07:28",
      "thumbnail_url": null,
      "title": "[내용수정] 10월 14일(수) 업데이트 안내",
-     "view_count": 51461
+     "view_count": 51551
     }
    ]
   },
@@ -534,6 +550,7 @@
     "operator_only": true,
     "play_check": true,
     "reportable": false,
+    "show_view_count": true,
     "title_max_len": 100,
     "use_comment": true,
     "use_meta": true,
@@ -544,9 +561,9 @@
    "count": 20,
    "has_next": true,
    "last": false,
-   "last_page_number": 4,
+   "last_page_number": 5,
    "mode": "PAGE",
-   "next_last_post_id": 1229149,
+   "next_last_post_id": 1232274,
    "page": 1,
    "page_size": 20,
    "posts": [
@@ -556,6 +573,193 @@
      "author_name": "몽련",
      "board_id": 3,
      "comment_count": 4,
+     "like_count": 0,
+     "post_id": 1242626,
+     "prefix": {
+      "id": 12,
+      "label": "진행중"
+     },
+     "published_at": "2026-12-22 22:41:05",
+     "thumbnail_url": null,
+     "title": "메리 도깨비마스! 트리 앞에서 찰칵! (~12/31 23:59)",
+     "view_count": 1444
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
+     "author_kind": null,
+     "author_name": "몽련",
+     "board_id": 3,
+     "comment_count": 1,
+     "like_count": 0,
+     "post_id": 1242623,
+     "prefix": {
+      "id": 12,
+      "label": "진행중"
+     },
+     "published_at": "2026-12-22 22:39:38",
+     "thumbnail_url": null,
+     "title": "타바로성의 모닥불 초대장 이벤트 (~27/1/3 23:59)",
+     "view_count": 1407
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
+     "author_kind": null,
+     "author_name": "몽련",
+     "board_id": 3,
+     "comment_count": 0,
+     "like_count": 0,
+     "post_id": 1242610,
+     "prefix": {
+      "id": 12,
+      "label": "진행중"
+     },
+     "published_at": "2026-12-22 22:19:50",
+     "thumbnail_url": null,
+     "title": "혹한의 수련장 (~27/1/6 정기 점검 전)",
+     "view_count": 3185
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
+     "author_kind": null,
+     "author_name": "몽련",
+     "board_id": 3,
+     "comment_count": 0,
+     "like_count": 1,
+     "post_id": 1242609,
+     "prefix": {
+      "id": 12,
+      "label": "진행중"
+     },
+     "published_at": "2026-12-22 22:19:20",
+     "thumbnail_url": null,
+     "title": "성탄 주화 교환 상점 (~27/1/6 정기 점검 전)",
+     "view_count": 2378
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
+     "author_kind": null,
+     "author_name": "몽련",
+     "board_id": 3,
+     "comment_count": 0,
+     "like_count": 0,
+     "post_id": 1242607,
+     "prefix": {
+      "id": 12,
+      "label": "진행중"
+     },
+     "published_at": "2026-12-22 22:18:49",
+     "thumbnail_url": null,
+     "title": "도깨비의 보은 패스 (~27/1/6 정기 점검 전)",
+     "view_count": 584
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
+     "author_kind": null,
+     "author_name": "몽련",
+     "board_id": 3,
+     "comment_count": 0,
+     "like_count": 0,
+     "post_id": 1242605,
+     "prefix": {
+      "id": 12,
+      "label": "진행중"
+     },
+     "published_at": "2026-12-22 22:18:02",
+     "thumbnail_url": null,
+     "title": "든든한 성장 출석부 (~27/1/6 정기 점검 전)",
+     "view_count": 421
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
+     "author_kind": null,
+     "author_name": "몽련",
+     "board_id": 3,
+     "comment_count": 1,
+     "like_count": 0,
+     "post_id": 1242604,
+     "prefix": {
+      "id": 12,
+      "label": "진행중"
+     },
+     "published_at": "2026-12-22 22:16:23",
+     "thumbnail_url": null,
+     "title": "한 해의 끝, 감사의 선물 (~27/1/6 정기 점검 전)",
+     "view_count": 907
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
+     "author_kind": null,
+     "author_name": "몽련",
+     "board_id": 3,
+     "comment_count": 0,
+     "like_count": 0,
+     "post_id": 1242603,
+     "prefix": {
+      "id": 12,
+      "label": "진행중"
+     },
+     "published_at": "2026-12-22 22:13:46",
+     "thumbnail_url": null,
+     "title": "성탄절 특별 미션 (~27/1/6 4:59)",
+     "view_count": 1642
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
+     "author_kind": null,
+     "author_name": "몽련",
+     "board_id": 3,
+     "comment_count": 0,
+     "like_count": 0,
+     "post_id": 1242600,
+     "prefix": {
+      "id": 12,
+      "label": "진행중"
+     },
+     "published_at": "2026-12-22 22:12:29",
+     "thumbnail_url": null,
+     "title": "타바로에 찾아온 성탄절 (~27/1/6 4:59)",
+     "view_count": 2193
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
+     "author_kind": null,
+     "author_name": "몽련",
+     "board_id": 3,
+     "comment_count": 4,
+     "like_count": 1,
+     "post_id": 1242597,
+     "prefix": {
+      "id": 12,
+      "label": "진행중"
+     },
+     "published_at": "2026-12-22 22:11:34",
+     "thumbnail_url": null,
+     "title": "캠페인 미니 게임: 경단 만들기 시즌 5 (~12/29 23:59)",
+     "view_count": 608
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
+     "author_kind": null,
+     "author_name": "몽련",
+     "board_id": 3,
+     "comment_count": 4,
+     "like_count": 0,
+     "post_id": 1241775,
+     "prefix": {
+      "id": 12,
+      "label": "진행중"
+     },
+     "published_at": "2026-12-20 01:00:16",
+     "thumbnail_url": null,
+     "title": "도깨비 총회에 함께해 주세요! (~12/24 23:59)",
+     "view_count": 1770
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
+     "author_kind": null,
+     "author_name": "몽련",
+     "board_id": 3,
+     "comment_count": 11,
      "like_count": 1,
      "post_id": 1240678,
      "prefix": {
@@ -564,8 +768,8 @@
      },
      "published_at": "2026-12-17 07:30:10",
      "thumbnail_url": null,
-     "title": "눈싸움 대전 즐기고 선물도 받아 가세요! (~12/22 23:59)",
-     "view_count": 1039
+     "title": "[기간연장] 눈싸움 대전 즐기고 선물도 받아 가세요! (~12/29 23:59)",
+     "view_count": 3709
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
@@ -582,7 +786,7 @@
      "published_at": "2026-12-15 23:54:58",
      "thumbnail_url": null,
      "title": "치지직&SOOP 드롭스 이벤트 시즌 4 진행 안내",
-     "view_count": 3770
+     "view_count": 6509
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
@@ -593,20 +797,20 @@
      "like_count": 0,
      "post_id": 1239403,
      "prefix": {
-      "id": 12,
-      "label": "진행중"
+      "id": 13,
+      "label": "종료"
      },
      "published_at": "2026-12-15 23:52:12",
      "thumbnail_url": null,
      "title": "캠페인 미니 게임: 신수팡 시즌 1 (~12/22 23:59)",
-     "view_count": 781
+     "view_count": 1117
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
      "author_kind": null,
      "author_name": "몽련",
      "board_id": 3,
-     "comment_count": 0,
+     "comment_count": 4,
      "like_count": 0,
      "post_id": 1239402,
      "prefix": {
@@ -616,7 +820,7 @@
      "published_at": "2026-12-15 23:51:23",
      "thumbnail_url": null,
      "title": "한 수 겨루자! 환영비무 (~27/1/6 정기 점검 전)",
-     "view_count": 736
+     "view_count": 1054
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
@@ -633,7 +837,7 @@
      "published_at": "2026-12-15 23:50:41",
      "thumbnail_url": null,
      "title": "모여라! 눈싸움 한판 (~12/30 정기 점검 전)",
-     "view_count": 755
+     "view_count": 942
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
@@ -650,15 +854,15 @@
      "published_at": "2026-12-15 23:49:38",
      "thumbnail_url": null,
      "title": "씩씩한 겨울나기 출석부 (~27/1/6 정기 점검 전)",
-     "view_count": 364
+     "view_count": 462
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
      "author_kind": null,
      "author_name": "몽련",
      "board_id": 3,
-     "comment_count": 4816,
-     "like_count": 63,
+     "comment_count": 4827,
+     "like_count": 64,
      "post_id": 1232298,
      "prefix": {
       "id": 13,
@@ -667,7 +871,7 @@
      "published_at": "2026-12-09 01:00:31",
      "thumbnail_url": null,
      "title": "숨은 낱말 찾기! 도사님의 선택은? (~12/15 23:59)",
-     "view_count": 24250
+     "view_count": 24487
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
@@ -684,7 +888,7 @@
      "published_at": "2026-12-09 00:35:58",
      "thumbnail_url": null,
      "title": "캠페인 미니 게임: 경단 만들기 시즌 4 (~12/15 23:59)",
-     "view_count": 2264
+     "view_count": 2296
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
@@ -701,191 +905,7 @@
      "published_at": "2026-12-09 00:35:40",
      "thumbnail_url": null,
      "title": "[내용수정]글자 조각 수집 이벤트 (~12/16 4:59)",
-     "view_count": 13710
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
-     "author_kind": null,
-     "author_name": "몽련",
-     "board_id": 3,
-     "comment_count": 1,
-     "like_count": 0,
-     "post_id": 1232269,
-     "prefix": {
-      "id": 12,
-      "label": "진행중"
-     },
-     "published_at": "2026-12-09 00:35:37",
-     "thumbnail_url": null,
-     "title": "도깨비의 보은 패스 (~12/23 정기 점검 전)",
-     "view_count": 1364
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
-     "author_kind": null,
-     "author_name": "몽련",
-     "board_id": 3,
-     "comment_count": 0,
-     "like_count": 0,
-     "post_id": 1232271,
-     "prefix": {
-      "id": 12,
-      "label": "진행중"
-     },
-     "published_at": "2026-12-09 00:35:36",
-     "thumbnail_url": null,
-     "title": "매일 쌓는 성장 출석부 (~12/23 정기 점검 전)",
-     "view_count": 655
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
-     "author_kind": null,
-     "author_name": "몽련",
-     "board_id": 3,
-     "comment_count": 49,
-     "like_count": 8,
-     "post_id": 1230770,
-     "prefix": {
-      "id": 13,
-      "label": "종료"
-     },
-     "published_at": "2026-12-08 12:15:00",
-     "thumbnail_url": null,
-     "title": "도깨비의세계 도사님들과 함께하는 크리스마스 특별한 기부 (~12/16 정기 점검 전)",
-     "view_count": 90891
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
-     "author_kind": null,
-     "author_name": "몽련",
-     "board_id": 3,
-     "comment_count": 15,
-     "like_count": 4,
-     "post_id": 1229416,
-     "prefix": {
-      "id": 13,
-      "label": "종료"
-     },
-     "published_at": "2026-12-02 00:45:47",
-     "thumbnail_url": null,
-     "title": "온천 여행 떠나실 효심 가득한 도사님을 찾습니다! (~12/15 23:59)",
-     "view_count": 11152
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
-     "author_kind": null,
-     "author_name": "몽련",
-     "board_id": 3,
-     "comment_count": 5,
-     "like_count": 0,
-     "post_id": 1229412,
-     "prefix": {
-      "id": 13,
-      "label": "종료"
-     },
-     "published_at": "2026-12-02 00:44:22",
-     "thumbnail_url": null,
-     "title": "캠페인 미니 게임: 경단 만들기 시즌 3 (~12/8 23:59)",
-     "view_count": 2411
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
-     "author_kind": null,
-     "author_name": "몽련",
-     "board_id": 3,
-     "comment_count": 0,
-     "like_count": 0,
-     "post_id": 1229411,
-     "prefix": {
-      "id": 13,
-      "label": "종료"
-     },
-     "published_at": "2026-12-02 00:42:30",
-     "thumbnail_url": null,
-     "title": "의좋은 형제 돕기 (~12/16 정기 점검 전)",
-     "view_count": 1759
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
-     "author_kind": null,
-     "author_name": "몽련",
-     "board_id": 3,
-     "comment_count": 0,
-     "like_count": 0,
-     "post_id": 1229410,
-     "prefix": {
-      "id": 13,
-      "label": "종료"
-     },
-     "published_at": "2026-12-02 00:41:37",
-     "thumbnail_url": null,
-     "title": "타바로 성 겨울나기 (~12/16 정기 점검 전)",
-     "view_count": 3676
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
-     "author_kind": null,
-     "author_name": "몽련",
-     "board_id": 3,
-     "comment_count": 0,
-     "like_count": 0,
-     "post_id": 1229409,
-     "prefix": {
-      "id": 13,
-      "label": "종료"
-     },
-     "published_at": "2026-12-02 00:41:05",
-     "thumbnail_url": null,
-     "title": "월동 준비 패스 (~12/16 정기 점검 전)",
-     "view_count": 979
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
-     "author_kind": null,
-     "author_name": "몽련",
-     "board_id": 3,
-     "comment_count": 1,
-     "like_count": 0,
-     "post_id": 1229405,
-     "prefix": {
-      "id": 13,
-      "label": "종료"
-     },
-     "published_at": "2026-12-02 00:40:45",
-     "thumbnail_url": null,
-     "title": "포근한 겨울맞이 출석부 (~12/16 정기 점검 전)",
-     "view_count": 704
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
-     "author_kind": null,
-     "author_name": "몽련",
-     "board_id": 3,
-     "comment_count": 0,
-     "like_count": 0,
-     "post_id": 1229403,
-     "prefix": {
-      "id": 12,
-      "label": "진행중"
-     },
-     "published_at": "2026-12-02 00:40:13",
-     "thumbnail_url": null,
-     "title": "전래동화 : 의좋은 형제 (~27/1/13 정기 점검 전)",
-     "view_count": 938
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492383983_32.webp",
-     "author_kind": null,
-     "author_name": "몽련",
-     "board_id": 3,
-     "comment_count": 7,
-     "like_count": 0,
-     "post_id": 1229149,
-     "prefix": null,
-     "published_at": "2026-12-01 11:53:21",
-     "thumbnail_url": null,
-     "title": "신규 서버 '이세' 오픈 기념 이벤트 모아보기!",
-     "view_count": 9324
+     "view_count": 13832
     }
    ]
   },
@@ -905,6 +925,7 @@
     "operator_only": true,
     "play_check": true,
     "reportable": false,
+    "show_view_count": true,
     "title_max_len": 100,
     "use_comment": true,
     "use_meta": true,
@@ -918,28 +939,56 @@
      "author_kind": null,
      "author_name": "도깨비의세계",
      "board_id": 1,
-     "comment_count": 8,
+     "comment_count": 15,
      "like_count": 0,
-     "post_id": 1241024,
+     "post_id": 1242708,
      "prefix": null,
-     "published_at": "2026-12-18 03:38:55",
+     "published_at": "2026-12-23 01:47:39",
      "thumbnail_url": null,
-     "title": "쇼케이스 티저 영상 공개 및 사전예약 안내",
-     "view_count": 783
+     "title": "미니 게임: 경단 만들기 이용 임시 차단 안내",
+     "view_count": 5459
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
      "author_kind": null,
      "author_name": "도깨비의세계",
      "board_id": 1,
-     "comment_count": 687,
+     "comment_count": 6,
+     "like_count": 0,
+     "post_id": 1242645,
+     "prefix": null,
+     "published_at": "2026-12-22 23:01:34",
+     "thumbnail_url": null,
+     "title": "12월 23일(수) 정기 점검 완료 및 보상 지급 안내",
+     "view_count": 7966
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
+     "author_kind": null,
+     "author_name": "도깨비의세계",
+     "board_id": 1,
+     "comment_count": 57,
+     "like_count": 0,
+     "post_id": 1241024,
+     "prefix": null,
+     "published_at": "2026-12-18 03:38:55",
+     "thumbnail_url": null,
+     "title": "쇼케이스 티저 영상 공개 및 사전예약 안내",
+     "view_count": 25997
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
+     "author_kind": null,
+     "author_name": "도깨비의세계",
+     "board_id": 1,
+     "comment_count": 692,
      "like_count": 0,
      "post_id": 10859,
      "prefix": null,
      "published_at": "2026-12-10 06:44:00",
      "thumbnail_url": null,
      "title": "확인된 문제 및 개선사항 제보 통합 안내 [26/12/17 10:00 최신화]",
-     "view_count": 163415
+     "view_count": 165147
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -953,7 +1002,7 @@
      "published_at": "2026-10-11 02:27:51",
      "thumbnail_url": null,
      "title": "[내용수정] 도깨비의세계 쿠폰 종합 안내",
-     "view_count": 204292
+     "view_count": 208812
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -967,7 +1016,7 @@
      "published_at": "2026-10-08 00:35:44",
      "thumbnail_url": null,
      "title": "도깨비의세계 플레이 전 필수 확인 사항 안내",
-     "view_count": 28794
+     "view_count": 29230
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -981,7 +1030,7 @@
      "published_at": "2026-10-07 02:39:06",
      "thumbnail_url": null,
      "title": "PC 버전(Google Play Games) 이용 환경 및 계정 이용 안내",
-     "view_count": 22342
+     "view_count": 22715
     }
    ]
   },
@@ -1001,6 +1050,7 @@
     "operator_only": true,
     "play_check": true,
     "reportable": false,
+    "show_view_count": true,
     "title_max_len": 100,
     "use_comment": false,
     "use_meta": true,
@@ -1026,10 +1076,52 @@
      "like_count": 0,
      "post_id": 9333,
      "prefix": null,
-     "published_at": "2026-12-17 00:45:00",
+     "published_at": "2026-12-22 22:03:00",
      "thumbnail_url": null,
-     "title": "확률형 아이템 정보 공개 (26.12.17 09:45 기준)",
-     "view_count": 479527
+     "title": "확률형 아이템 정보 공개 (26.12.23 08:00 기준)",
+     "view_count": 489433
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
+     "author_kind": null,
+     "author_name": "도깨비의세계",
+     "board_id": 14,
+     "comment_count": 0,
+     "like_count": 0,
+     "post_id": 9287,
+     "prefix": null,
+     "published_at": "2026-12-22 22:02:00",
+     "thumbnail_url": null,
+     "title": "의복 합성 확률 (26.12.23 08:00~)",
+     "view_count": 52275
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
+     "author_kind": null,
+     "author_name": "도깨비의세계",
+     "board_id": 14,
+     "comment_count": 0,
+     "like_count": 0,
+     "post_id": 9262,
+     "prefix": null,
+     "published_at": "2026-12-22 22:01:00",
+     "thumbnail_url": null,
+     "title": "랜덤 상자 확률 (선택 상자 제외 랜덤 상자) (26.12.23 08:00~)",
+     "view_count": 35613
+    },
+    {
+     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
+     "author_kind": null,
+     "author_name": "도깨비의세계",
+     "board_id": 14,
+     "comment_count": 0,
+     "like_count": 0,
+     "post_id": 9276,
+     "prefix": null,
+     "published_at": "2026-12-22 22:00:00",
+     "thumbnail_url": null,
+     "title": "탈것 합성 확률 (26.12.23 08:00~)",
+     "view_count": 20153
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -1043,49 +1135,7 @@
      "published_at": "2026-12-15 23:41:42",
      "thumbnail_url": null,
      "title": "연단술 확률 (26.12.16 09:00~)",
-     "view_count": 1505
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
-     "author_kind": null,
-     "author_name": "도깨비의세계",
-     "board_id": 14,
-     "comment_count": 0,
-     "like_count": 0,
-     "post_id": 9262,
-     "prefix": null,
-     "published_at": "2026-12-09 00:30:00",
-     "thumbnail_url": null,
-     "title": "랜덤 상자 확률 (선택 상자 제외 랜덤 상자) (26.12.17 09:45~)",
-     "view_count": 34837
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
-     "author_kind": null,
-     "author_name": "도깨비의세계",
-     "board_id": 14,
-     "comment_count": 0,
-     "like_count": 0,
-     "post_id": 9287,
-     "prefix": null,
-     "published_at": "2026-11-11 09:14:00",
-     "thumbnail_url": null,
-     "title": "의복 합성 확률 (26.11.18 11:00~)",
-     "view_count": 51326
-    },
-    {
-     "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
-     "author_kind": null,
-     "author_name": "도깨비의세계",
-     "board_id": 14,
-     "comment_count": 0,
-     "like_count": 0,
-     "post_id": 9276,
-     "prefix": null,
-     "published_at": "2026-11-05 01:48:40",
-     "thumbnail_url": null,
-     "title": "탈것 합성 확률 (26.12.16 09:00~)",
-     "view_count": 19731
+     "view_count": 1937
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -1099,7 +1149,7 @@
      "published_at": "2026-11-04 01:00:00",
      "thumbnail_url": null,
      "title": "기운 발현 확률 (26.12.16 09:00~)",
-     "view_count": 5791
+     "view_count": 5879
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -1113,7 +1163,7 @@
      "published_at": "2026-10-21 00:05:00",
      "thumbnail_url": null,
      "title": "[내용추가] 장비 등급별 추가 효과 부여 확률 (재조율 확률) (26.10.21 12:00~)",
-     "view_count": 51799
+     "view_count": 52220
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -1127,7 +1177,7 @@
      "published_at": "2026-10-21 00:05:00",
      "thumbnail_url": null,
      "title": "단 봉인해제 확률 (26.10.21 12:00~)",
-     "view_count": 20112
+     "view_count": 20370
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -1141,7 +1191,7 @@
      "published_at": "2026-10-14 01:30:00",
      "thumbnail_url": null,
      "title": "랜덤 염색약 확률 (26.10.14 10:30~)",
-     "view_count": 4469
+     "view_count": 4603
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -1155,7 +1205,7 @@
      "published_at": "2026-10-10 01:50:55",
      "thumbnail_url": null,
      "title": "영석 상점 - 의복 랜덤 열쇠 확률 (26.10.10 11:00~)",
-     "view_count": 10913
+     "view_count": 11027
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -1169,7 +1219,7 @@
      "published_at": "2026-10-08 01:11:14",
      "thumbnail_url": null,
      "title": "돌파 확률 - 장비, 가호, 도술 (26.12.16 09:00~)",
-     "view_count": 16447
+     "view_count": 16690
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -1183,7 +1233,7 @@
      "published_at": "2026-10-08 01:08:39",
      "thumbnail_url": null,
      "title": "내면의 길 옵션 확률 (26.12.16 09:00~)",
-     "view_count": 4703
+     "view_count": 4781
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -1197,7 +1247,7 @@
      "published_at": "2026-10-08 01:07:28",
      "thumbnail_url": null,
      "title": "영석 상점 - 염색약 랜덤 상자 확률 (26.10.08~)",
-     "view_count": 3410
+     "view_count": 3503
     },
     {
      "author_image_url": "https://gcdn.pcpf.kakaogames.com/ui-contents/community/dokkaebi/community_dokkaebi_1788492375171_2.webp",
@@ -1211,7 +1261,7 @@
      "published_at": "2026-10-08 01:06:48",
      "thumbnail_url": null,
      "title": "가호 소환 확률 (가호 주머니) (26.10.08~)",
-     "view_count": 81989
+     "view_count": 83450
     }
    ]
   },

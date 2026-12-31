@@ -1,9 +1,25 @@
 {
  "notices": [
   {
+   "id": 1245499,
+   "board": "notice",
+   "title": "<54차> 비정상적인 게임 진행 관련 계정 제재 및 보호 조치 안내",
+   "date": "2026-12-30T17:28+09:00",
+   "tag": "제재",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1245499"
+  },
+  {
+   "id": 1245489,
+   "board": "notice",
+   "title": "12월 30일(수) 임시 점검 완료 및 보상 지급 안내",
+   "date": "2026-12-30T17:11+09:00",
+   "tag": "보상",
+   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1245489"
+  },
+  {
    "id": 1245272,
    "board": "notice",
-   "title": "12월 30일(수) 임시 점검 안내",
+   "title": "[조기종료] 12월 30일(수) 임시 점검 안내",
    "date": "2026-12-30T15:00+09:00",
    "tag": "점검",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1245272"
@@ -11,7 +27,7 @@
   {
    "id": 1245213,
    "board": "notice",
-   "title": "환영비무 사전 등록이 불가한 현상 관련 안내",
+   "title": "[정상화] 환영비무 사전 등록이 불가한 현상 관련 안내",
    "date": "2026-12-30T11:35+09:00",
    "tag": "안내",
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1245213"
@@ -289,22 +305,6 @@
    "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=event&id=1241775"
   },
   {
-   "id": 1241383,
-   "board": "notice",
-   "title": "12월 18일(금) 임시 점검 완료 및 보상 지급 안내",
-   "date": "2026-12-18T19:02+09:00",
-   "tag": "보상",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1241383"
-  },
-  {
-   "id": 1241116,
-   "board": "notice",
-   "title": "[완료][내용추가] 12월 18일(금) 임시 점검 안내",
-   "date": "2026-12-18T17:20+09:00",
-   "tag": "점검",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1241116"
-  },
-  {
    "id": 1240678,
    "board": "event",
    "title": "[기간연장] 눈싸움 대전 즐기고 선물도 받아 가세요! (~12/29 23:59)",
@@ -322,30 +322,6 @@
   }
  ],
  "pinned": [
-  {
-   "id": 1245272,
-   "board": "notice",
-   "title": "12월 30일(수) 임시 점검 안내",
-   "date": "2026-12-30T15:00+09:00",
-   "tag": "점검",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1245272"
-  },
-  {
-   "id": 1245213,
-   "board": "notice",
-   "title": "환영비무 사전 등록이 불가한 현상 관련 안내",
-   "date": "2026-12-30T11:35+09:00",
-   "tag": "안내",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1245213"
-  },
-  {
-   "id": 1245159,
-   "board": "notice",
-   "title": "12월 30일(수) 정기 점검 완료 및 보상 지급 안내",
-   "date": "2026-12-30T10:00+09:00",
-   "tag": "보상",
-   "url": "https://forum.kakaogames.com/dokkaebi/postView/?code=notice&id=1245159"
-  },
   {
    "id": 1243612,
    "board": "notice",
@@ -404,7 +380,7 @@
   }
  ],
  "maintenance": {
-  "title": "12월 30일(수) 임시 점검 안내",
+  "title": "[조기종료] 12월 30일(수) 임시 점검 안내",
   "kind": "임시",
   "start": "2026-12-30T16:00+09:00",
   "end": "2026-12-30T17:30+09:00",
@@ -490,27 +466,11 @@
  ],
  "videos": [
   {
-   "id": "E-cvCNaYfpw",
-   "title": "[도깨비의 세계] 90강화까지 최고효율 재화&강화 전략 총정리 [도술VS무기]",
-   "channel": "투즈TV",
-   "date": "2026-12-31T06:41+09:00",
-   "views": 8885,
-   "official": false
-  },
-  {
    "id": "59bEbYD2pX0",
    "title": "[도깨비의 세계]점검끝 패키지 미쳤네  79단계 사냥터 입성 ㅋ_ㅋ108만투력 7.3공  6돌파 8개보유 [무 소과금 꿀팁  정보 공유]  #도깨비",
    "channel": "깨비야",
    "date": "2026-12-31T01:35+09:00",
-   "views": 17355,
-   "official": false
-  },
-  {
-   "id": "1Y-yTuperCw",
-   "title": "[도깨비의 세계]다시 정상화 ㅋ_ㅋ108만투력 7.3공  6돌파 8개보유 [무 소과금 꿀팁  정보 공유]  #도깨비",
-   "channel": "깨비야",
-   "date": "2026-12-31T01:30+09:00",
-   "views": 0,
+   "views": null,
    "official": false
   },
   {
@@ -518,7 +478,7 @@
    "title": "도깨비 무과금 스펙업 관련 의심 댓글 답변 5가지 - 금옥석 수급 + 영석 구매 내역 등등",
    "channel": "도모",
    "date": "2026-12-30T21:45+09:00",
-   "views": 10321,
+   "views": null,
    "official": false
   },
   {
@@ -526,7 +486,7 @@
    "title": "[도깨비의 세계]패키지 미쳤네  79단계 사냥터 입성 ㅋ_ㅋ108만투력 7.3공  6돌파 8개보유 [무 소과금 꿀팁  정보 공유]  #도깨비",
    "channel": "깨비야",
    "date": "2026-12-30T19:49+09:00",
-   "views": 16510,
+   "views": null,
    "official": false
   },
   {
@@ -534,7 +494,15 @@
    "title": "[도깨비의 세계] 오늘은 뭐가 업데이트가 되었을까요?  / 쵸피",
    "channel": "쵸튜브[쵸피]",
    "date": "2026-12-30T14:14+09:00",
-   "views": 24293,
+   "views": null,
+   "official": false
+  },
+  {
+   "id": "9ZZ1Ck8vyoA",
+   "title": "[도깨비의 세계]기개의장 올금장 완 ㅋ_ㅋ106만투력 7.2공  6돌파 8개보유 [무 소과금 꿀팁  정보 공유]  #도깨비",
+   "channel": "깨비야",
+   "date": "2026-12-30T13:00+09:00",
+   "views": null,
    "official": false
   },
   {
@@ -542,23 +510,7 @@
    "title": "도깨비 무과금 – 업데이트 및 폭풍 성장 9가지 - 강타몰빵!!!",
    "channel": "도모",
    "date": "2026-12-30T12:46+09:00",
-   "views": 28335,
-   "official": false
-  },
-  {
-   "id": "l0H7GjF9UMU",
-   "title": "[도깨비의세계] 😀대박 엽전 패키지 - 2가지만 기억하세요 /12.30 패치후 꼭 해야할일",
-   "channel": "쵸튜브[쵸피]",
-   "date": "2026-12-30T11:05+09:00",
-   "views": 35841,
-   "official": false
-  },
-  {
-   "id": "o5BOUrNw3uU",
-   "title": "[도깨비의세계] 가호 주머니 1200개 오픈 / 레전드 결과 공개",
-   "channel": "쵸튜브[쵸피]",
-   "date": "2026-12-30T07:31+09:00",
-   "views": 10761,
+   "views": null,
    "official": false
   },
   {
@@ -566,7 +518,7 @@
    "title": "도깨비 무과금 공략 9가지 - 업데이트 + 2주의 약속 성장 폭발!!!",
    "channel": "도모",
    "date": "2026-12-29T19:36+09:00",
-   "views": 23907,
+   "views": null,
    "official": false
   },
   {
@@ -574,31 +526,7 @@
    "title": "[도깨비의 세계] 가호주머니 700+500=1200개 도전 과연 전설가호는 몇개 나올까요?  / 쵸피",
    "channel": "쵸튜브[쵸피]",
    "date": "2026-12-29T19:03+09:00",
-   "views": 19589,
-   "official": false
-  },
-  {
-   "id": "yswIRP3MOmA",
-   "title": "플스5 없이 붉은사막과 도깨비 누워서 가능? 신제품 떴다 #shorts",
-   "channel": "센터로드TV",
-   "date": "2026-12-29T12:27+09:00",
-   "views": 5319,
-   "official": false
-  },
-  {
-   "id": "3-uwDW2-Aac",
-   "title": "[도깨비의세계] 무소과금 최신 성장 가이드 - 12.29버전 / 초보자 뉴비게이션",
-   "channel": "쵸튜브[쵸피]",
-   "date": "2026-12-29T09:35+09:00",
-   "views": 36045,
-   "official": false
-  },
-  {
-   "id": "eNZLYU-3wqQ",
-   "title": "[도깨비의세계] 1월6일까지 꼭 준비하세요 / 현재 1순위 스펙업",
-   "channel": "쵸튜브[쵸피]",
-   "date": "2026-12-28T09:15+09:00",
-   "views": 59339,
+   "views": null,
    "official": false
   },
   {
@@ -606,7 +534,7 @@
    "title": "[도깨비의 세계] 1300k 돌아가네..도술강화가 짱이다ㅋ_ㅋ103만투력 6.9공  6돌파 8개보유 [무 소과금 꿀팁  정보 공유]  #도깨비",
    "channel": "깨비야",
    "date": "2026-12-28T05:05+09:00",
-   "views": 32715,
+   "views": null,
    "official": false
   },
   {
@@ -614,7 +542,7 @@
    "title": "도깨비 무과금 단각 상점 구매 우선순위 + 흑전 상점 구매 우선순위",
    "channel": "도모",
    "date": "2026-12-27T19:53+09:00",
-   "views": 27210,
+   "views": null,
    "official": false
   },
   {
@@ -622,7 +550,7 @@
    "title": "[도깨비의세계] 도술70찍고, 회심의장 오픈갑니다!! [무소과금 꿀팁가이드]",
    "channel": "투즈TV",
    "date": "2026-12-27T15:31+09:00",
-   "views": 29785,
+   "views": null,
    "official": false
   },
   {
@@ -630,7 +558,7 @@
    "title": "도깨비 무과금 10만 금전 → 조화의파동 후기 (강타덱, 파멸덱은 다음주 수요일)",
    "channel": "도모",
    "date": "2026-12-27T15:16+09:00",
-   "views": 23391,
+   "views": null,
    "official": false
   },
   {
@@ -638,15 +566,7 @@
    "title": "[도깨비의 세계] 도술강화  73강 샷ㅋ_ㅋ103만투력 6.9공  6돌파 8개보유 [무 소과금 꿀팁  정보 공유]  #도깨비",
    "channel": "깨비야",
    "date": "2026-12-27T02:07+09:00",
-   "views": 36639,
-   "official": false
-  },
-  {
-   "id": "FqrndGH6bCU",
-   "title": "[도깨비의 세계] 신규유저~중수까지 전설장비 세팅 가이드 총정리 [순서/강화/각성/돌파/추가옵션]",
-   "channel": "투즈TV",
-   "date": "2026-12-26T19:34+09:00",
-   "views": 57436,
+   "views": null,
    "official": false
   },
   {
@@ -654,7 +574,7 @@
    "title": "도깨비 무과금 공략 17가지 - 강화 비경 vs 요혼석 비경, 전강비 → 곡옥(?), 무기 각성 등등",
    "channel": "도모",
    "date": "2026-12-26T15:46+09:00",
-   "views": 20595,
+   "views": null,
    "official": false
   },
   {
@@ -662,7 +582,7 @@
    "title": "[도깨비의 세계] 크리스마스는 개나주자..100만투력 달성 회심의장 오픈ㅋ_ㅋ 6.9공  6돌파 8개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
    "channel": "깨비야",
    "date": "2026-12-25T20:40+09:00",
-   "views": 34448,
+   "views": null,
    "official": false
   },
   {
@@ -670,17 +590,73 @@
    "title": "도깨비 무과금 쇼케이스 초월? 그리고 현재까지 곡옥과 금전 획득 총정",
    "channel": "도모",
    "date": "2026-12-25T16:16+09:00",
-   "views": 29199,
+   "views": null,
    "official": false
   },
   {
-   "id": "O6BqjOYHSb4",
-   "title": "[도깨비의세계] 강타 최고점 분당 91마리 \"오강덱\" 리뷰 (feat.오제님)",
-   "channel": "쵸튜브[쵸피]",
-   "date": "2026-12-25T12:44+09:00",
-   "views": 64588,
+   "id": "BuekO5JSb_s",
+   "title": "[도깨비의세계] 일상초월 업데이트 사전예약🔥",
+   "channel": "도깨비의세계 공식",
+   "date": "2026-12-25T13:00+09:00",
+   "views": null,
+   "official": true
+  },
+  {
+   "id": "nZflaJv_Q5w",
+   "title": "[도깨비의세계] '일상초월' 업데이트 쇼케이스, 도깨비전(Vision) LIVE 📹",
+   "channel": "도깨비의세계 공식",
+   "date": "2026-12-25T13:00+09:00",
+   "views": null,
+   "official": true
+  },
+  {
+   "id": "U0HcpXimqv4",
+   "title": "도깨비 무과금 필수 시청!!! - 쇼케이스 총정리 - 도술통합 and 융합, 초월경지, 생활형 컨텐츠, 분신 소환?! 등등",
+   "channel": "도모",
+   "date": "2026-12-25T13:00+09:00",
+   "views": null,
    "official": false
+  },
+  {
+   "id": "GHZF_C2Agqo",
+   "title": "[도깨비의세계]📣중요 일반 도술 10돌  - 도술 융합시스템과 강화 총통합 / 갓겜 등극 - 12.24 쇼케이스 총정리",
+   "channel": "쵸튜브[쵸피]",
+   "date": "2026-12-25T13:00+09:00",
+   "views": null,
+   "official": false
+  },
+  {
+   "id": "LIazLmWG0a4",
+   "title": "[도깨비의세계] 4시 30분 쇼케이스 과연 초월,생활은 어떻게 나올까요? / 쵸피 무이1",
+   "channel": "쵸튜브[쵸피]",
+   "date": "2026-12-25T13:00+09:00",
+   "views": null,
+   "official": false
+  },
+  {
+   "id": "tzJSnAIQQlY",
+   "title": "[도깨비의세계] 4시반 쇼케이스 대기방 / 내실 야무지게 쌓았습니다 [무소과금 꿀팁가이드]",
+   "channel": "투즈TV",
+   "date": "2026-12-25T13:00+09:00",
+   "views": null,
+   "official": false
+  },
+  {
+   "id": "KrBOg07bWys",
+   "title": "[도깨비의 세계] 쇼케이스 4시30분 큰거오나 작은거오나 장례식일까 ㄷㄱㄷㄱㅋ_ㅋ98만투력 6.6공  6돌파 8개보유 [무 소과금 꿀팁  정보 공유]  #도깨비 #슈퍼켓",
+   "channel": "깨비야",
+   "date": "2026-12-25T13:00+09:00",
+   "views": null,
+   "official": false
+  },
+  {
+   "id": "C_McSYSursc",
+   "title": "[도깨비의세계] BGM 겨울의 타바로 | 1 Hour Loop🎄",
+   "channel": "도깨비의세계 공식",
+   "date": "2026-12-24T13:00+09:00",
+   "views": null,
+   "official": true
   }
  ],
- "updated_at": "2026-12-31T10:06+09:00"
+ "updated_at": "2026-12-31T13:27+09:00"
 }
